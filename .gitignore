@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.olean
+*.pyc
+.ruff_cache/
+pairs.csv

@@ -1,0 +1,4574 @@
+source,row,rpn
+gold,1,A B - D * C /
+gold,2,A B 2 * B + +
+gold,3,B 7 * C 7 * + D 7 * +
+gold,4,A B * C - A -
+gold,5,A 2 * B *
+gold,6,A 2 / B *
+gold,7,B C + D + A -
+gold,8,A B C + -
+gold,9,C D B * A / -
+gold,10,A 3 * B C + C + /
+gold,11,C 100 / B A - *
+gold,12,A B - B 2 * -
+gold,13,A B + C /
+gold,14,A A * A 2 * 2 * + B *
+gold,15,A 2 1 / B * -
+gold,16,A B C * +
+gold,17,B A * A +
+gold,18,60 A / B *
+gold,19,A B + C *
+gold,20,A 2 / 2 /
+gold,21,C A B / /
+gold,22,A D A B / * C A B / * + -
+gold,23,A 5 *
+gold,24,C B / A /
+gold,25,A 2 A * + 2 A * B - +
+gold,26,A B * A C * +
+gold,27,A 3 / 3 / 3 /
+gold,28,A B B C * 100 / - -
+gold,29,C B - A /
+gold,30,A A B - + A B - C + +
+gold,31,A D D + B / * C -
+gold,32,A C * B C * -
+gold,33,A A B - +
+gold,34,C A B * * D *
+gold,35,C A B * *
+gold,36,A B * C + 2 / D +
+gold,37,E A B + C + D + -
+gold,38,A 2 / 2 /
+gold,39,C A B * * D -
+gold,40,A B + A C - +
+gold,41,A B * C D * + E F * +
+gold,42,A C / B C / +
+gold,43,D E C * + F B * + A /
+gold,44,A B - C + D +
+gold,45,B C A / * 60 *
+gold,46,B 12 * A 12 * *
+gold,47,A B + C + D *
+gold,48,B B A + +
+gold,49,A 2 / 2 / 2 / 2 /
+gold,50,B A 3 * - 3 /
+gold,51,A B + C -
+gold,52,A A B * 100 / -
+gold,53,B A / C *
+gold,54,60 C C + C B - + + A /
+gold,55,E D B * + A C * +
+gold,56,C A A B * + A B * 3 * B * + +
+gold,57,A B - A +
+gold,58,C A A 2 / B + + -
+gold,59,A B + 2 *
+gold,60,A D + B - C /
+gold,61,A 12 * A 12 * 2 / +
+gold,62,A 2 * A -
+gold,63,A B * C *
+gold,64,A B - C /
+gold,65,A B * C / D * E -
+gold,66,A A B * 100 / +
+gold,67,A B + 5 -
+gold,68,A C * B -
+gold,69,A B D + C + * 100 /
+gold,70,A 2 / B 2 / + C 2 / +
+gold,71,A A A * + A A * A * + A A * A * A * + A A * A * A * A * +
+gold,72,F 4 * A B + C + D + /
+gold,73,A 2 / B -
+gold,74,A C - B *
+gold,75,C A B 2 / / *
+gold,76,B C C + C + E E + E + E + + -
+gold,77,A B C + -
+gold,78,A B * C /
+gold,79,D C / B A * * B A * /
+gold,80,A 2 * 3 /
+gold,81,A B C + -
+gold,82,A A E * + C 100 / A E * * + E * B B E * + D + F * +
+gold,83,B 2 / A - A * B 2 / A - +
+gold,84,A A 2 / C + B + -
+gold,85,A C B + * B A * +
+gold,86,A 2 * 1 +
+gold,87,A B * C / 2 *
+gold,88,A B 60 2 / * -
+gold,89,A B * C B * -
+gold,90,C A - B /
+gold,91,A B * 2 / A C - -
+gold,92,A B + 7 + C -
+gold,93,24 A / 7 *
+gold,94,A C B * *
+gold,95,A B + D - C + D 1 - -
+gold,96,A A 2 / - A 2 / 2 / - A 2 / 2 / 3 / -
+gold,97,A B 30 2 / - 2 * -
+gold,98,A B * 2 * C *
+gold,99,6 A *
+gold,100,D C 2 * E - + A -
+gold,101,C B * A * D / E *
+gold,102,60 B / A * C -
+gold,103,A 2 / 2 / 2 / 2 / 2 /
+gold,104,A 2 * A +
+gold,105,A B + C + 3 /
+gold,106,A A A + + A A + A + + A A + A + A + + A A + A + A + A + + B +
+gold,107,A A 2 / + A 2 / 2 / + A 2 / 2 / 2 / +
+gold,108,D A B C * * - C /
+gold,109,A B * C D * +
+gold,110,A B * A * A B * B * -
+gold,111,A B + C +
+gold,112,B A 100 / B * -
+gold,113,C A B - /
+gold,114,A 2 / A +
+gold,115,A B + 7 /
+gold,116,A A B * 100 / -
+gold,117,A A B + +
+gold,118,A A C - + D B + D + +
+gold,119,A B C + -
+gold,120,A 2 * B C * + 8 +
+gold,121,C A B * / D E * *
+gold,122,B A + B +
+gold,123,A B B 2 / + -
+gold,124,B A 100 / B * - C /
+gold,125,A 2 A * +
+gold,126,A 1 + 2 *
+gold,127,A D *
+gold,128,B A * C - D -
+gold,129,A B C * -
+gold,130,A 5 * 2 B * +
+gold,131,C 2 * D 2 * + 6 /
+gold,132,A B A + + A C - +
+gold,133,C A * D B * +
+gold,134,A B C - +
+gold,135,A A 3 / 2 * -
+gold,136,D B A * - C /
+gold,137,B C - A *
+gold,138,B A + 2 * B A + B + +
+gold,139,A B - C - C - D -
+gold,140,B C - A -
+gold,141,C C A - B - +
+gold,142,A B D + *
+gold,143,A B C + +
+gold,144,B A 2 / * A 7 * +
+gold,145,C A * B +
+gold,146,A 2 / B +
+gold,147,A B - C /
+gold,148,A B + 2 *
+gold,149,B 60 * C A * - D - A /
+gold,150,A B * C -
+gold,151,A A B + + A B + C - + A B + C - D + +
+gold,152,C B - A - C B - + C +
+gold,153,B 24 * A +
+gold,154,A B - C /
+gold,155,A 9 * C +
+gold,156,A B 60 / *
+gold,157,A 2 / A +
+gold,158,A 2 / B *
+gold,159,C A B / - B *
+gold,160,A B - C /
+gold,161,A A 2 / + 2 / A A 2 / + +
+gold,162,B A * C A 2 * * + B A * /
+gold,163,A B + C /
+gold,164,B 100 / C * A 100 / C * +
+gold,165,A A B + +
+gold,166,B A + A + A + A +
+gold,167,A D /
+gold,168,A B 100 / A * - B 100 / A * C - -
+gold,169,A A 2 / B + -
+gold,170,A A B * 100 / + C C D * 100 / - +
+gold,171,A C * B D * +
+gold,172,A 2 * B 4 * +
+gold,173,A 12 * A * 3 /
+gold,174,A B C + C C * + -
+gold,175,A C * B - D + C -
+gold,176,C A A 4 / - 1 + B + -
+gold,177,A C B / *
+gold,178,A E * B E * + C E * + D E * + F -
+gold,179,C A 3 * + B /
+gold,180,A A 2 / +
+gold,181,D C - B A + /
+gold,182,B A B * A B * C * 100 / - *
+gold,183,B A 2 * -
+gold,184,A A B + + A B + A + C - +
+gold,185,5 2 A * +
+gold,186,B A A 2 * + -
+gold,187,A 2 B 100 / A * * B 100 / A * + -
+gold,188,A B * 2 / 2 3 / *
+gold,189,A B + 2 /
+gold,190,A B B * + C -
+gold,191,A B + C +
+gold,192,A D * B D * + C * 2 / D /
+gold,193,B 100 / A * C 100 / B 100 / A * * -
+gold,194,A 2 * A +
+gold,195,D A B + C + -
+gold,196,A 2 * A A * +
+gold,197,B A * C *
+gold,198,B A - B +
+gold,199,D B A * C - *
+gold,200,4 A * 4 A * B / 2 * /
+gold,201,A A 2 / A 3 / + -
+gold,202,B A - C *
+gold,203,D B - C / A +
+gold,204,A C B * -
+gold,205,A B + C D + F + F + G + -
+gold,206,A B * C - D /
+gold,207,A B * C +
+gold,208,A B - B C - /
+gold,209,C B C * + A B C * * +
+gold,210,C B A * /
+gold,211,B A / 2 *
+gold,212,A A 3 / - A 3 / 2 / -
+gold,213,2 A * B *
+gold,214,A C B * 4 * - B /
+gold,215,B A C * /
+gold,216,A B * C - C 2 * -
+gold,217,A C B * -
+gold,218,C B - A -
+gold,219,C B - C C A * 100 / - -
+gold,220,A B + C - D +
+gold,221,A A 2 / B + -
+gold,222,C B A + +
+gold,223,2 A * A +
+gold,224,E A B + C + D + *
+gold,225,A B / A B / B / +
+gold,226,D C 24 * *
+gold,227,B 2 * C + A *
+gold,228,A B C + -
+gold,229,B A / B C - A / -
+gold,230,A C / A C / 4 / -
+gold,231,A B 2 / *
+gold,232,A A B * + C + D +
+gold,233,A B + C + D -
+gold,234,B A / B 3 / A / +
+gold,235,C D * A B + -
+gold,236,A B - C - 2 A * +
+gold,237,A C * B C D + * +
+gold,238,A C B * - A C B * - 1 2 / * -
+gold,239,A A B 100 / A * + 2 * +
+gold,240,A C 2 * * 60 /
+gold,241,B A - C A * -
+gold,242,A B + C -
+gold,243,C A - B /
+gold,244,5 B * 5 C * + 60 /
+gold,245,A 2 * 4 *
+gold,246,A A + 60 * B +
+gold,247,A C B / * A -
+gold,248,A B + C + C A * + C A * A * + C A * A * A * +
+gold,249,A 7 * B /
+gold,250,B 24 2 / A + 24 A / + 24 2 / A + 24 A / + 2 / + -
+gold,251,A C * B -
+gold,252,D E + C * C * D E + B * + A + F *
+gold,253,B C D * -
+gold,254,A B + 4 *
+gold,255,10 A -
+gold,256,B C * B C - C * + A *
+gold,257,A A B * B + +
+gold,258,A B + C +
+gold,259,A B C + D + - E /
+gold,260,B B 4 / + B 4 / A * +
+gold,261,C 100 * A B * -
+gold,262,B A * C A * +
+gold,263,B C * A /
+gold,264,A C * A B - D * +
+gold,265,A 7 * B +
+gold,266,C A B + +
+gold,267,A 6 * 2 A * + A 6 * 2 / 2 A * 2 * + -
+gold,268,D B A * * C A * +
+gold,269,A C B / *
+gold,270,A 2 / 2 /
+gold,271,A B * C +
+gold,272,C A 100 / C * - B A 100 / C * / C A 100 / C * - * -
+gold,273,A B * C D + E + -
+gold,274,A B - C -
+gold,275,A C + B D - +
+gold,276,A C B / *
+gold,277,C C 2 * + A *
+gold,278,A B + C /
+gold,279,A B C D * + -
+gold,280,12 A B - *
+gold,281,A 2 / 3 /
+gold,282,A B C + -
+gold,283,B A / A - C - A *
+gold,284,D C A * - B /
+gold,285,A B C - /
+gold,286,A B C * -
+gold,287,A B - C + A -
+gold,288,B A * B +
+gold,289,E C / F D / + D *
+gold,290,B A * C *
+gold,291,A B * A -
+gold,292,A D * B D * + C D * +
+gold,293,C A B / /
+gold,294,A B * C / 7 * E * D *
+gold,295,B A C / + C B * +
+gold,296,A B + C -
+gold,297,D C B * - B /
+gold,298,A 3 A * + 3 A * B + +
+gold,299,C A * A /
+gold,300,A C B + C + -
+gold,301,A A 2 * +
+gold,302,C A B - -
+gold,303,A B - B 2 * - 5 /
+gold,304,D C * C A * B * -
+gold,305,C B A / /
+gold,306,C A B * *
+gold,307,C 2 / A * C 2 / B * + 60 /
+gold,308,D A - D B - + D C + + D 2 / + C /
+gold,309,A B * C D * +
+gold,310,A C * B /
+gold,311,A B C + *
+gold,312,A 2 / B /
+gold,313,A 2 / B /
+gold,314,A B * C -
+gold,315,3 A * 2 A * -
+gold,316,3 B +
+gold,317,A B + C *
+gold,318,B C A / +
+gold,319,C B / A C - D / +
+gold,320,A B C * -
+gold,321,B A * C A / - 12 *
+gold,322,B A C * -
+gold,323,6 A * A B - C + +
+gold,324,C A * D B * + 100 /
+gold,325,A B - C / D *
+gold,326,B C B + +
+gold,327,B A + 3 /
+gold,328,A A 1 4 / * A A 1 4 / * - 1 5 / * + -
+gold,329,B A 100 / B * -
+gold,330,B C * A +
+gold,331,B A B C + / * A B A B C + / * - -
+gold,332,B C A * /
+gold,333,A 2 A * + A +
+gold,334,A A 1 * 3 / - A A 1 * 3 / - 1 * A 1 * 3 / / -
+gold,335,A A 2 * + A 2 * B - + C /
+gold,336,A B - C -
+gold,337,C A B * -
+gold,338,C A - B /
+gold,339,C D B * - A /
+gold,340,B A / 1 +
+gold,341,A A B + + C /
+gold,342,A C - B *
+gold,343,A C - B /
+gold,344,B A / C +
+gold,345,F C D / * B * G H - /
+gold,346,D C * E * A B + 8 * / 8 *
+gold,347,B 3 / A /
+gold,348,A B C + /
+gold,349,A B - 3 / A B - 3 / *
+gold,350,B C + D -
+gold,351,B C - D - A 2 - / E F / /
+gold,352,B C * D 100 / A B - * E * + D 100 / A B - * F * +
+gold,353,A B * C - D /
+gold,354,A B + C A - A / /
+gold,355,C A B + /
+gold,356,A B C + -
+gold,357,A B + C D + -
+gold,358,C A / B /
+gold,359,A B - C /
+gold,360,E B C / *
+gold,361,A B * A +
+gold,362,A B * C D * -
+gold,363,C 7 * B * A *
+gold,364,C D * A B * -
+gold,365,A A 2 * +
+gold,366,B A 100 / B * -
+gold,367,A A 4 / A 2 / + B + -
+gold,368,B D - A C - -
+gold,369,A A B + *
+gold,370,A B * B - A *
+gold,371,B C / A -
+gold,372,C 9 *
+gold,373,A 2 / B 2 / +
+gold,374,A A A 2 * + 2 / 3 / -
+gold,375,A B C * * B C * +
+gold,376,A C B + -
+gold,377,A B C + D + -
+gold,378,C A C + D * 100 / A B * 100 / - -
+gold,379,A B C * /
+gold,380,4 A * B + A +
+gold,381,C A - C B + +
+gold,382,A C B / / B -
+gold,383,B A * 2 / 7 *
+gold,384,C D * A - B - C -
+gold,385,A 2 * 2 *
+gold,386,A D C / B * +
+gold,387,2 A B + *
+gold,388,A B * C -
+gold,389,C B / D * A B / D * -
+gold,390,A 100 / C B * *
+gold,391,A A B - + A B - C + + A A B - + + D -
+gold,392,A B - C - A / 100 *
+gold,393,60 60 A / + A * 60 /
+gold,394,A B B 2 / + -
+gold,395,A B * C D * + E /
+gold,396,A B - 2 / C - D +
+gold,397,E C D * A B * + *
+gold,398,2 A * A B + +
+gold,399,A A B + / 100 *
+gold,400,A A 2 * B - + A 2 * C + +
+gold,401,C B A + -
+gold,402,A B C + -
+gold,403,A C * B D * +
+gold,404,A B + C + D + E + 5 /
+gold,405,A D * B E * + C F * +
+gold,406,A B + C + E + F -
+gold,407,A B + C -
+gold,408,A A 2 * +
+gold,409,A A * B C * -
+gold,410,B A * C - D - C -
+gold,411,A B - C D - +
+gold,412,A 2 * B * C /
+gold,413,C D * A B + -
+gold,414,A 4 / 2 /
+gold,415,C D B 12 * * +
+gold,416,A 2 * A + B +
+gold,417,D A B * C / /
+gold,418,A B C + -
+gold,419,B A * A C + -
+gold,420,C D E + - B /
+gold,421,A 3 /
+gold,422,A A E * E / + B C E / * - D /
+gold,423,A A B * +
+gold,424,A C * B *
+gold,425,A A 2 / + A 2 / + A +
+gold,426,B C 100 / B * - A /
+gold,427,C A * A B + /
+gold,428,A B + C - 2 2 * 3 3 * + +
+gold,429,B C * B + 2 / A /
+gold,430,A 2 / 2 /
+gold,431,A A 2 * +
+gold,432,D E C A * - B / -
+gold,433,A B * C +
+gold,434,2 B * A +
+gold,435,B 2 * A *
+gold,436,B C * A /
+gold,437,B A A * C + + A -
+gold,438,B C + D *
+gold,439,A A 2 / - A 2 / 3 / -
+gold,440,C B + A 100 / C B + * +
+gold,441,2 A A 2 / + *
+gold,442,A D * B E * + C F * +
+gold,443,B C - A /
+gold,444,C D / A *
+gold,445,B C + A -
+gold,446,C D + D A + + C B - +
+gold,447,A B * D C * + E A C + * +
+gold,448,A B * C /
+gold,449,A B + B C - +
+gold,450,A B C + -
+gold,451,C B A - -
+gold,452,B A * C /
+gold,453,A 7 * B 7 * +
+gold,454,A B B + +
+gold,455,1 1 + A B - C - D / +
+gold,456,C B + A /
+gold,457,A B 2 B * + 2 2 B * * + C + -
+gold,458,A B / C *
+gold,459,B A * C B * +
+gold,460,A B - C +
+gold,461,A B C 7 * + -
+gold,462,2 A B - *
+gold,463,A A 4 / A 2 / + B + -
+gold,464,C A D + * B -
+gold,465,A 10 / A 10 / *
+gold,466,A 60 * B /
+gold,467,C B / B -
+gold,468,A B C + -
+gold,469,C B A - 2 * +
+gold,470,3 2 A * *
+gold,471,B C * A C * -
+gold,472,A 4 / 1 2 / *
+gold,473,A 3 * A -
+gold,474,A B * C D + *
+gold,475,B A / C *
+gold,476,A A B + + A B + C + + A B + C + D - + E -
+gold,477,B 12 * A -
+gold,478,A A 2 + +
+gold,479,A 2 * B *
+gold,480,B A A 2 / + *
+gold,481,24 B 12 * + C 1 + 1 + /
+gold,482,C 12 *
+gold,483,A 7 * B *
+gold,484,A C - B *
+gold,485,C B * D + A -
+gold,486,A A B + + A B + C - + D *
+gold,487,A A + B B + +
+gold,488,B A + A + A + A + A +
+gold,489,A B * A *
+gold,490,C D * E + A B * -
+gold,491,B C - D A / /
+gold,492,A 5 /
+gold,493,A B * 2 *
+gold,494,A A 2 / - A 2 / 2 / -
+gold,495,A E * C D * B * -
+gold,496,A B + C -
+gold,497,A B B 2 * + -
+gold,498,A C * B -
+gold,499,B C + A C + -
+gold,500,A B A - -
+gold,501,A B + C *
+gold,502,A 2 * 2 * 2 * 2 * A -
+gold,503,A A B + + 2 A B + * +
+gold,504,C A 100 / C * + B 100 / C A 100 / C * + * -
+gold,505,B C * A / 12 * D -
+gold,506,A 60 * B C + D + -
+gold,507,A B D * C E * + -
+gold,508,A B * B B * -
+gold,509,C C B / A * + 9 +
+gold,510,60 A / B C + *
+gold,511,A B * 7 *
+gold,512,A A B * + C 24 * D / +
+gold,513,B 2 * A -
+gold,514,2 B A - *
+gold,515,A B C + D + -
+gold,516,A B * C -
+gold,517,A A B - +
+gold,518,A A 4 / - A A 4 / - 5 / -
+gold,519,A B * C + A - D /
+gold,520,B A C * /
+gold,521,A B - C /
+gold,522,A B - 2 /
+gold,523,A D * B E * + C F * +
+gold,524,C D * A D * + D B * + 7 *
+gold,525,A B - B C + - D -
+gold,526,B A C / -
+gold,527,D C * B / A *
+gold,528,1 A + B - C + D +
+gold,529,C 2 B A - * *
+gold,530,B B A * 100 / -
+gold,531,A C B * - B /
+gold,532,A B + B +
+gold,533,A B + C A * 24 - +
+gold,534,2 A * B +
+gold,535,2 A * 2 B * + 2 * 4 /
+gold,536,A B C + B C + / +
+gold,537,A B * C *
+gold,538,A B - 3 / A +
+gold,539,C B A * -
+gold,540,A B * A C * + A D * +
+gold,541,A B - 2 / C -
+gold,542,A A * C * B +
+gold,543,A B C + D + -
+gold,544,A B * C -
+gold,545,A 2 / 2 / 2 /
+gold,546,A A A A * * +
+gold,547,A B - 12 /
+gold,548,B A * A + B + 7 *
+gold,549,A B * C D * + E * F /
+gold,550,A B * A +
+gold,551,A 3 / 4 *
+gold,552,A 2 / B +
+gold,553,A B + C + D E + F + 7 * -
+gold,554,B A / B +
+gold,555,B C * A C * -
+gold,556,A B * C *
+gold,557,A C * B C * +
+gold,558,A B + C *
+gold,559,B A + C C + - 2 /
+gold,560,A B * C *
+gold,561,A C - B C - + C +
+gold,562,A 2 * A +
+gold,563,A B * C /
+gold,564,A B * C C D + + C D + E + + F + -
+gold,565,D A B + C + -
+gold,566,B A A * - A -
+gold,567,B 2 * A -
+gold,568,D A * D B / C * +
+gold,569,A B 12 / /
+gold,570,A B / C *
+gold,571,C D A * B / *
+gold,572,A A B / +
+gold,573,D F E * -
+gold,574,A A 4 / - B B 3 / - +
+gold,575,7 A * B - C - D - E - F - 2 /
+gold,576,C A B * *
+gold,577,C 60 * A / D 60 * B / +
+gold,578,A 2 * B B * +
+gold,579,A B - C -
+gold,580,A B C + - D - D /
+gold,581,B 12 * A / B /
+gold,582,A 2 * B - A 2 * A + +
+gold,583,A 2 * 1 2 / A * 3 * + 1 2 / A * B - C + +
+gold,584,A A 2 / + A 2 / B * + 3 /
+gold,585,A B 100 / A * -
+gold,586,B 100 * A /
+gold,587,A B - C +
+gold,588,A 2 B * * 2 /
+gold,589,A D B / *
+gold,590,C A D * - B /
+gold,591,A 7 / B C * -
+gold,592,B 12 * C + A + 12 /
+gold,593,A A B - +
+gold,594,A A 2 * + A 2 * A * B - + C +
+gold,595,B C - E / B A - D / +
+gold,596,B C + D + E /
+gold,597,C A * D B * +
+gold,598,A B 2 * *
+gold,599,60 A + 2 60 * +
+gold,600,B A * C *
+gold,601,A A B / + B A B / + + B A B / + B / +
+gold,602,A C - B /
+gold,603,B C + A + B C + + C +
+gold,604,A C 100 / A * -
+gold,605,A A 4 / - B /
+gold,606,B 2 / B A / - A +
+gold,607,A B * C D * +
+gold,608,2 A * A +
+gold,609,A A B * 100 / +
+gold,610,A A 3 / -
+gold,611,A C B - + C -
+gold,612,C A B / /
+gold,613,B C + D + A /
+gold,614,A A A * + A 2 * + 7 *
+gold,615,A A B * 100 / A C * 100 / + -
+gold,616,A 60 * B C + /
+gold,617,A A B / 2 / -
+gold,618,A 2 * A +
+gold,619,A B C + -
+gold,620,A B + C + C C + -
+gold,621,3 A * C * A A * D * +
+gold,622,A A A * +
+gold,623,G A B C * D + E + F + - +
+gold,624,A B * A B * +
+gold,625,A C / D F / + G +
+gold,626,2 A 2 * A + *
+gold,627,C B * A *
+gold,628,B A 2 * 60 / /
+gold,629,A A B + + A C + +
+gold,630,A 12 B * -
+gold,631,A 5 -
+gold,632,B A C * + A -
+gold,633,A A B + + C D + -
+gold,634,100 A - 100 B - +
+gold,635,C C B - +
+gold,636,C A A 2 / + B + -
+gold,637,A 2 * 2 * 2 * 2 *
+gold,638,A B + C + D - E -
+gold,639,A A 2 / - A 2 / 2 / -
+gold,640,A 3 * A 3 * B / +
+gold,641,A B C + -
+gold,642,B A / C /
+gold,643,A B * C +
+gold,644,A B A * *
+gold,645,A C * B D * +
+gold,646,A A 2 * +
+gold,647,C A / C B / -
+gold,648,A 12 * B - B A * - B A * -
+gold,649,C E B - D * * A 12 * +
+gold,650,D A B * - C /
+gold,651,A 5 * B 2 * +
+gold,652,A B * 100 / C /
+gold,653,A 60 / 2 * 7 *
+gold,654,2 3 C * B - * A +
+gold,655,A D * B D * + C D - *
+gold,656,7 A B * C * *
+gold,657,B B A / -
+gold,658,A B - C - D /
+gold,659,C A / B *
+gold,660,A C * B /
+gold,661,A A 2 * +
+gold,662,C B - 60 * A C B - * - A -
+gold,663,D 2 * B / C 2 * A / + E *
+gold,664,A A 2 / + A A 2 / + 2 / + A A 2 / + A A 2 / + 2 / + 2 / + A A 2 / + A A 2 / + 2 / + A A 2 / + A A 2 / + 2 / + 2 / + 2 / +
+gold,665,D A * B C 100 / D A * * + -
+gold,666,A B C * + E *
+gold,667,A B + C + 3 /
+gold,668,A B * C + A -
+gold,669,A B - 2 /
+gold,670,B A * 24 C / *
+gold,671,C A B / /
+gold,672,A B + A +
+gold,673,A A 2 / B + -
+gold,674,A B / A C / -
+gold,675,C D + 2 * A /
+gold,676,A 2 * A B - 2 / +
+gold,677,A A B * 100 / +
+gold,678,A B * C * D E * F * /
+gold,679,A 2 * A + A 2 * A + B - +
+gold,680,A B 7 * *
+gold,681,B B 2 * C * +
+gold,682,C A B * A B * 3 / - -
+gold,683,A B / C * D *
+gold,684,A B C + D + -
+gold,685,A B * C D + E - F + G - -
+gold,686,B A A 2 / + - 2 /
+gold,687,A B - C /
+gold,688,A C B / *
+gold,689,A B + C +
+gold,690,A B C + - D E + +
+gold,691,B C + A -
+gold,692,C B - A -
+gold,693,A B C * -
+gold,694,A B C + 2 B * + -
+gold,695,A B * A 3 / C * + A C * B 3 / * +
+gold,696,C B * A / 1 -
+gold,697,D A B + C + -
+gold,698,A B / C -
+gold,699,B A - A 2 * -
+gold,700,A C * D + A B * - 1 +
+gold,701,2 A * 7 *
+gold,702,A B * C * 7 *
+gold,703,B C * 60 /
+gold,704,C B * A *
+gold,705,A D - C - B /
+gold,706,A B * C /
+gold,707,D A B + C + -
+gold,708,B 2 * D /
+gold,709,A 2 * B -
+gold,710,C A - B /
+gold,711,D A B * C / B / *
+gold,712,A B - C + D -
+gold,713,C 60 * A B + /
+gold,714,A B + C +
+gold,715,A 12 * B *
+gold,716,B A B * +
+gold,717,A B C + -
+gold,718,C B + A 2 / -
+gold,719,E A - B / C * D /
+gold,720,A B + B C + +
+gold,721,A B + C -
+gold,722,2 A 2 / A 2 / * *
+gold,723,A B * C -
+gold,724,A C B - *
+gold,725,A A B - +
+gold,726,A B + C -
+gold,727,B C * A C * -
+gold,728,A B C + D + E F / + - F *
+gold,729,A A 2 / B + -
+gold,730,A B C * +
+gold,731,A B * C D * +
+gold,732,B D * C D 2 * * + A +
+gold,733,A B C + F D * + E + -
+gold,734,C A - B /
+gold,735,A B - E D * C - /
+gold,736,A A 4 / - 60 *
+gold,737,D C * B * A *
+gold,738,A B * E + F +
+gold,739,A A 2 / + B *
+gold,740,A B - C -
+gold,741,A C * B D * +
+gold,742,A B * C D + E B * + -
+gold,743,B A * C - A -
+gold,744,A E * B + C D + +
+gold,745,B A * C D * + 6 *
+gold,746,A 2 / B / A 2 / C / +
+gold,747,A C - B / 2 *
+gold,748,2 2 A * * 2 A * + A +
+gold,749,B A * 7 *
+gold,750,C A B * *
+gold,751,A A 2 / +
+gold,752,B A 3 * /
+gold,753,C 100 / A * B -
+gold,754,A B * C /
+gold,755,A 60 B / * 60 * 60 B / *
+gold,756,A E * B + D * C +
+gold,757,D A / B / C +
+gold,758,B A 2 * /
+gold,759,A 2 / A + 3 * A 2 / A + +
+gold,760,B D + E +
+gold,761,A 2 * A +
+gold,762,A B + B +
+gold,763,12 2 * 12 2 / - A *
+gold,764,A 2 / 2 / 2 / 2 / 2 /
+gold,765,A 2 * A +
+gold,766,B B A + *
+gold,767,B C + A -
+gold,768,A B C * + 12 /
+gold,769,B A - 2 / A + 10 -
+gold,770,A B * C +
+gold,771,A 2 A * + B +
+gold,772,A C * B -
+gold,773,A B C + /
+gold,774,A B 100 / A * -
+gold,775,A B + C -
+gold,776,A 2 / A 2 / 3 / - B - B 5 / -
+gold,777,E A B C * D * * *
+gold,778,A 2 2 * 2 * * D /
+gold,779,A B * C /
+gold,780,C B / C A / -
+gold,781,A A 2 * + B + B 2 / + C -
+gold,782,A 7 B * - 7 /
+gold,783,A B + C + A B + C + D / +
+gold,784,A 4 * A -
+gold,785,A C * B C + -
+gold,786,A A 2 * + A 2 * B + + C /
+gold,787,A 10 +
+gold,788,A B * C *
+gold,789,B C + D + E + F + A /
+gold,790,D A B + C + -
+gold,791,A B B 2 * + -
+gold,792,A B - 2 /
+gold,793,C A * B / 60 -
+gold,794,B 2 * A +
+gold,795,A 2 / B *
+gold,796,A B C * -
+gold,797,A B / C + B C + *
+gold,798,A A B + + A B + C * + A C / + C 4 * +
+gold,799,A B B C + + -
+gold,800,B 3 / A *
+gold,801,A A B * 100 / C + -
+gold,802,B A - B + 2 /
+gold,803,A B - B 2 / - 2 / A / 100 *
+gold,804,C B / A /
+gold,805,D A B * - C / 2 *
+gold,806,A B + B + B +
+gold,807,A B * C D * + F +
+gold,808,A B * C *
+gold,809,A B + 2 * B -
+gold,810,2 A B * *
+gold,811,B B 100 - B 100 - A + + -
+gold,812,A B * A C * +
+gold,813,A A B - A B - C * B / - -
+gold,814,D A B + C + -
+gold,815,A B / B /
+gold,816,A 4 / B -
+gold,817,A 3 /
+gold,818,C A - B +
+gold,819,A C B * D E * + -
+gold,820,B 4 / A *
+gold,821,A B 2 * B 2 * * / B -
+gold,822,B A - 2 /
+gold,823,B A A + -
+gold,824,B C + A B + C + / A B + C + *
+gold,825,A A 2 / + B -
+gold,826,60 B * A A B * + -
+gold,827,C D * A B * -
+gold,828,D A C B * + 2 * A C B * + + -
+gold,829,B A / C A / + D A / +
+gold,830,A B + C /
+gold,831,A B + B 2 / + C *
+gold,832,C A B + -
+gold,833,B B 3 / - A -
+gold,834,A B + A 2 / + 2 B * +
+gold,835,C D + A B + -
+gold,836,A B * C -
+gold,837,C A - B +
+gold,838,B A / 5 /
+gold,839,A 12 * B -
+gold,840,A B - 2 /
+gold,841,A 2 * A - A 2 * 3 / -
+gold,842,A B 2 * C * /
+gold,843,A B C 2 * + C + +
+gold,844,A C B / 100 * -
+gold,845,A B D B * + C + *
+gold,846,A B C + -
+gold,847,A 60 * B * C *
+gold,848,A A B * + A B * C + +
+gold,849,A B - B 2 * -
+gold,850,C B * A *
+gold,851,A B C - /
+gold,852,A 4 *
+gold,853,A C * B /
+gold,854,A B + C *
+gold,855,A C - B 2 / /
+gold,856,A A B - +
+gold,857,A C * B +
+gold,858,A A 2 * +
+gold,859,A B - 2 *
+gold,860,A 2 / C * A 2 / B * +
+gold,861,A 2 A * + 1 2 / A * +
+gold,862,A C * B D * +
+gold,863,A B C * D + -
+gold,864,A 2 / 2 /
+gold,865,C C 7 D * * C B * - *
+gold,866,B C * A *
+gold,867,A C * B +
+gold,868,A B 365 * * C / D *
+gold,869,A 2 / A +
+gold,870,B A / C *
+gold,871,A A 2 * + A 2 * B - +
+gold,872,A 2 B * - 2 /
+gold,873,A C * B +
+gold,874,2 A * B C + /
+gold,875,B A * A +
+gold,876,C B - A +
+gold,877,A B * D E + C 12 * * - C 12 * /
+gold,878,B A * C +
+gold,879,A B B 2 / + -
+gold,880,C A - A B + -
+gold,881,A 2 / B -
+gold,882,A A B - +
+gold,883,A D * B E * + C F * +
+gold,884,30 A C * * D + B C * 4 * -
+gold,885,C A * B *
+gold,886,A B - C - B C + 2 / +
+gold,887,A B + C *
+gold,888,A 2 / B +
+gold,889,C B A * - 2 /
+gold,890,D A B + C + -
+gold,891,B C - A /
+gold,892,A C * B -
+gold,893,C B * A - C B * A - B / -
+gold,894,A B - A B - 4 / -
+gold,895,C A / B *
+gold,896,B A - 2 *
+gold,897,A A 2 * + B + B 2 * + A 2 / +
+gold,898,B A - 2 *
+gold,899,A C - B /
+gold,900,B A * 10 B * +
+gold,901,C A B + -
+gold,902,A B + C + D +
+gold,903,A C B * -
+gold,904,A B C * - D /
+gold,905,C A B * *
+gold,906,B A * A + C A * +
+gold,907,E A B C * + D + /
+gold,908,C E * B A - /
+gold,909,C D * A * B C * -
+gold,910,B A * D C * -
+gold,911,B C 2 * A + *
+gold,912,A B 2 / C * +
+gold,913,B 7 * A -
+gold,914,C D + A /
+gold,915,B 2 * A * B A * +
+gold,916,B A / C +
+gold,917,A B C + -
+gold,918,C A * B *
+gold,919,A B * C D * +
+gold,920,A B * B A / B C / + C + -
+gold,921,D 2 * 2 * 2 * B + A -
+gold,922,A B C + -
+gold,923,C 60 B A + / * D *
+gold,924,A 2 / B +
+gold,925,A B + C - D +
+gold,926,E A B * C D * + -
+gold,927,7 B C - A * *
+gold,928,A B * C 12 * +
+gold,929,A B / C *
+gold,930,B A + C - D + E -
+gold,931,A A B + + A B + B / + A B + B / 3 * +
+gold,932,A B C + -
+gold,933,A B * 6 /
+gold,934,A A B - +
+gold,935,B C + A / B A / -
+gold,936,A B + C + D *
+gold,937,A 2 3 / B * +
+gold,938,A 12 * B + C 12 * D + -
+gold,939,A 4 * A +
+gold,940,A 4 /
+gold,941,A A 1 * 2 / + A 1 * 2 / + A +
+gold,942,A 2 * 2 * A 2 * + A +
+gold,943,C B - A /
+gold,944,A A 3 / - B - C /
+gold,945,A B 2 / +
+gold,946,A C B / *
+gold,947,A B C + /
+gold,948,A C - B 30 / /
+gold,949,C A B - /
+gold,950,A B C + /
+gold,951,A A 3 / - A 4 / -
+gold,952,7 A B * * C /
+gold,953,D A 2 * / C * D A / B * -
+gold,954,B C D * *
+gold,955,C B + A C B + B + - -
+gold,956,12 A B * * C /
+gold,957,A B - C +
+gold,958,A A B + +
+gold,959,A B * C D * +
+gold,960,A A B / -
+gold,961,A C * C + B 100 / A C * C + * +
+gold,962,B A * C * D E * -
+gold,963,B 60 /
+gold,964,C 2 / A * B + 2 /
+gold,965,A C B * /
+gold,966,A B * C D * + E /
+gold,967,G B A * C D * + F + -
+gold,968,A B C + D + -
+gold,969,A B - A B - 2 / +
+gold,970,A B * C +
+gold,971,A 1 * 2 / A + B +
+gold,972,A 2 * B 12 * + 4 + A 2 * B 12 * + 4 + 4 / -
+gold,973,4 C * 12 D * + A B * +
+gold,974,A A B * 100 / + A A B * 100 / + C * 100 / +
+gold,975,12 A -
+gold,976,E A B * C D * + -
+gold,977,A C + E G + + 2 /
+gold,978,A B + C + 2 *
+gold,979,A 12 * A 12 * 2 / + A 12 * 2 / A / + A 12 * 2 / A / B * +
+gold,980,A B * 12 /
+gold,981,B A + A + A + A +
+gold,982,A B - C *
+gold,983,A B * C D * -
+gold,984,D F * 60 / E *
+gold,985,60 B C + -
+gold,986,A B B C * + B B C * + + -
+gold,987,B A + C +
+gold,988,C B A / /
+gold,989,A E C * E * - B E D * E * - +
+gold,990,60 60 * A /
+gold,991,A A 2 / + A 2 / 3 * + B + C -
+gold,992,2 B * B A + + B + C *
+gold,993,C A B * -
+gold,994,A 2 * 2 * 2 * 2 *
+gold,995,C A / B *
+gold,996,1 2 / B * 365 * 1 2 / A * 365 * +
+gold,997,A A B - + A B - 2 * +
+gold,998,A B C + -
+gold,999,A B * C -
+gold,1000,A 2 * B + A 2 * + A +
+gold,1001,A 60 B + * 60 /
+gold,1002,A C * B *
+gold,1003,D B C + A * - A /
+gold,1004,B 2 / B A + B + +
+gold,1005,C A B + - 1 2 * /
+gold,1006,A A B * 100 / - C -
+gold,1007,A C B / -
+gold,1008,A A B - + C *
+gold,1009,A B - C + D - E + F +
+gold,1010,A B + A B + 2 / + A B + 2 / C * + A B + 2 / C * D + +
+gold,1011,A A B + + A B + 3 * + A B + 3 * 2 * +
+gold,1012,A E * B F * + C G * + D H * +
+gold,1013,A A 2 * + A A 2 * + 2 / B + -
+gold,1014,C A B * * A B * /
+gold,1015,A B / C *
+gold,1016,A 5 C * B B * + /
+gold,1017,A 12 * B + C -
+gold,1018,D C * A B * -
+gold,1019,A B C + -
+gold,1020,A 2 * 2 *
+gold,1021,D A * A * A * A * A * A * A * A *
+gold,1022,B A C * -
+gold,1023,A 2 * B 2 * +
+gold,1024,A B + C *
+gold,1025,C A B + -
+gold,1026,C B 100 / A * *
+gold,1027,B C * A C * -
+gold,1028,A C / A 2 * C / + A B + C / +
+gold,1029,C 4 /
+gold,1030,A B * C * C * A /
+gold,1031,A B * B +
+gold,1032,A A B * + A B * C * + D /
+gold,1033,B C - A *
+gold,1034,A C - B D - +
+gold,1035,A B + C + D *
+gold,1036,A A 2 / +
+gold,1037,D A B + C + -
+gold,1038,A 12 B * * C -
+gold,1039,B 2 A * * 2 A * + A +
+gold,1040,B A - B A - + B +
+gold,1041,A B + 3 A * +
+gold,1042,A B * 2 *
+gold,1043,B C * C A * -
+gold,1044,C B + A +
+gold,1045,A A 1 * 2 / +
+gold,1046,B D / C * D *
+gold,1047,A B * C +
+gold,1048,A A 2 * + A A 2 * + + B 100 / A A 2 * + A A 2 * + + * +
+gold,1049,C C A * 100 / + C C A * 100 / + B * 100 / - C - C / 100 *
+gold,1050,B C * A C * -
+gold,1051,A 2 B * * 2 B * + B +
+gold,1052,A C * B -
+gold,1053,C F - C I - +
+gold,1054,A B + B 2 / +
+gold,1055,B C F * + D H * + E G * + A -
+gold,1056,A 2 / B *
+gold,1057,A B * C /
+gold,1058,B B A * +
+gold,1059,A 2 / B *
+gold,1060,A B 60 * * 7 *
+gold,1061,A A B + + A B + C - +
+gold,1062,C 2 * B + A + C -
+gold,1063,A B + C D + + E -
+gold,1064,B C 60 * A / *
+gold,1065,A B C * D + -
+gold,1066,A B + C + A B + C + +
+gold,1067,B B A / A + -
+gold,1068,A 12 * 6 + A 12 * +
+gold,1069,A B / 2 *
+gold,1070,A A 2 / A 4 / + B + -
+gold,1071,A B C + - 2 /
+gold,1072,A B 100 / A * -
+gold,1073,8 C -
+gold,1074,7 A * B C + D + E + F + -
+gold,1075,A C E D * + -
+gold,1076,A A B + + A B + C - + 2 *
+gold,1077,A B + C + D -
+gold,1078,A A 3 / -
+gold,1079,A A B - +
+gold,1080,A 2 A * B - + 2 A * B - 2 / +
+gold,1081,A 2 * B *
+gold,1082,A F G * A D E * B C * + - + -
+gold,1083,A B + C +
+gold,1084,A B + A + A B + A B + * +
+gold,1085,A B - B 2 * -
+gold,1086,12 A + B C + -
+gold,1087,A B + C *
+gold,1088,A 2 * B 2 * + C 2 * +
+gold,1089,C B A / *
+gold,1090,2 A *
+gold,1091,C B * D A * -
+gold,1092,A 2 / A 2 / 4 / -
+gold,1093,2 B A - *
+gold,1094,A B * D +
+gold,1095,E A B * C * D / *
+gold,1096,C 4 /
+gold,1097,B A + 2 *
+gold,1098,B A - B A - 2 / -
+gold,1099,A A 4 / - A A 4 / - 5 / -
+gold,1100,A A B + + C D * *
+gold,1101,A A B + + A C - + 3 /
+gold,1102,B B B A + * +
+gold,1103,A B + A + C -
+gold,1104,B B A - * B A - -
+gold,1105,3 A * B * 60 /
+gold,1106,A 3 * B C * + C 5 * +
+gold,1107,A B + 2 / A B + + A +
+gold,1108,A B C * -
+gold,1109,A B + C -
+gold,1110,A B + C -
+gold,1111,B A * C -
+gold,1112,B 10 *
+gold,1113,D A B + C + *
+gold,1114,A B * A C * B 2 / * + D +
+gold,1115,B 2 * A -
+gold,1116,A B + C + C + D + 5 /
+gold,1117,D C B * - A /
+gold,1118,7 B * A -
+gold,1119,A A 2 * + B C + +
+gold,1120,B A B - *
+gold,1121,A C * B D * +
+gold,1122,B A - 2 * 2 /
+gold,1123,B 4 /
+gold,1124,A 2 * 2 * B /
+gold,1125,B A 100 / B * -
+gold,1126,A A B - +
+gold,1127,A C * B D * +
+gold,1128,A B * C * D *
+gold,1129,A B + C -
+gold,1130,1 2 / A * B -
+gold,1131,A C B / -
+gold,1132,A B * C D * + E +
+gold,1133,A A B + +
+gold,1134,A B * C +
+gold,1135,A B B 2 * + B 2 * 2 * + B 2 * 2 * 2 * + -
+gold,1136,C 7 * A 6 * A B + + -
+gold,1137,A 3 / 2 *
+gold,1138,B A / B +
+gold,1139,A B 7 * -
+gold,1140,A B B 2 / C - + D + -
+gold,1141,A A 3 / - 2 *
+gold,1142,D B B / C A / + /
+gold,1143,B A 2 * *
+gold,1144,100 C * B / 100 A - B - * 100 /
+gold,1145,A B * 3 / B / B -
+gold,1146,A 2 A * +
+gold,1147,A B + 3 B * +
+gold,1148,A B C * -
+gold,1149,C A B + /
+gold,1150,A B C * - D /
+gold,1151,B B A - 2 / -
+gold,1152,C A B / *
+gold,1153,A A 2 / - B 2 * - B -
+gold,1154,B C + D + E + F + G + H + 7 /
+gold,1155,B 100 / D * E * A 100 / C * E * -
+gold,1156,B B 2 * + B 2 * 2 * + B 2 * 2 * 2 * + B 2 * 2 * 2 * 2 * +
+gold,1157,A B - C - 2 /
+gold,1158,B C * 4 * A /
+gold,1159,A B A * *
+gold,1160,A B * 2 / C + D A - +
+gold,1161,A B - C -
+gold,1162,A B * 1 1 + * C *
+gold,1163,A 2 / B -
+gold,1164,C 7 * A A * B 2 * + -
+gold,1165,A C * B D * +
+gold,1166,A B B C * C * + - D /
+gold,1167,60 C * B / A *
+gold,1168,B C + A /
+gold,1169,A A B + / 100 *
+gold,1170,A B * C -
+gold,1171,B 100 + 2 * B 100 + + B +
+gold,1172,A B + 6 * A B + +
+gold,1173,C A * D B * +
+gold,1174,A B + C B + -
+gold,1175,A 2 / B +
+gold,1176,B A * C + 7 *
+gold,1177,C F * D F * + E +
+gold,1178,B C - A -
+gold,1179,A A B + + A B + A * +
+gold,1180,A A B - +
+gold,1181,A B C + D + E + F + -
+gold,1182,B A + A *
+gold,1183,A B 3 * B + - 2 /
+gold,1184,C A B / * D A B / * + 5 /
+gold,1185,A A 3 / - B -
+gold,1186,A 12 * 7 *
+gold,1187,B C + A /
+gold,1188,A B B C + + D - D 2 * + -
+gold,1189,A B * C /
+gold,1190,A 30 * B 30 * + C 30 * + D /
+gold,1191,A C * B C * *
+gold,1192,A B + C *
+gold,1193,A E * B F * + D G * +
+gold,1194,A 2 * A B - /
+gold,1195,B A * B +
+gold,1196,A B - C /
+gold,1197,A B * C -
+gold,1198,B B 2 / A * + B 2 / +
+gold,1199,B A 2 / + A C + -
+gold,1200,A B + A B + +
+gold,1201,A B * 12 *
+gold,1202,A C * B - C / C /
+gold,1203,A A B * 100 / - C C D * 100 / - -
+gold,1204,B 2 * B * B G * + G *
+gold,1205,A B * 2 A B * * +
+gold,1206,E D + A C + B C + * * A C + B C + * C * +
+gold,1207,D A B 1 + C + * /
+gold,1208,A A 2 * + B 1 2 + * + A 2 / A 2 * + +
+gold,1209,B A - 2 / A +
+gold,1210,C B B * A * *
+gold,1211,A C * B D * +
+gold,1212,A B * C /
+gold,1213,C B A * *
+gold,1214,C 12 * A + B + 2 / D +
+gold,1215,B 6 *
+gold,1216,A A B + +
+gold,1217,A B + C + B *
+gold,1218,A B 100 / A * - C 100 / A B 100 / A * - * +
+gold,1219,C D A / -
+gold,1220,B 1 A + /
+gold,1221,A 2 * B 2 * + C /
+gold,1222,12 A / B * C *
+gold,1223,A A 2 * +
+gold,1224,B A * A +
+gold,1225,A A 3 / - B +
+gold,1226,A 7 * B 7 * + C D * E 3 * + +
+gold,1227,A B 3 B * + -
+gold,1228,A B - C +
+gold,1229,A B * C /
+gold,1230,B A C * - A /
+gold,1231,A B 100 / A * +
+gold,1232,A 2 B * +
+gold,1233,A 5 * A 2 * 2 * +
+gold,1234,C A - B /
+gold,1235,A B - A 2 / - A 4 / -
+gold,1236,A B + A B + 2 / +
+gold,1237,A B C * -
+gold,1238,B 4 * B 2 / 3 * +
+gold,1239,A 2 / A + B *
+gold,1240,C A + B -
+gold,1241,C B A + -
+gold,1242,B A * C A * +
+gold,1243,1 2 / A * 1 2 / B * + 1 2 / C * + D -
+gold,1244,D B * D C * + D A * +
+gold,1245,A B * C * D *
+gold,1246,A 2 * A +
+gold,1247,A A 2 / + A A 2 / / +
+gold,1248,A B + 1 2 / A B + * -
+gold,1249,D 5 * A B * - C /
+gold,1250,12 A * 8 D 12 - * +
+gold,1251,2 B A - *
+gold,1252,A B 100 / A * - C *
+gold,1253,C A * C B * +
+gold,1254,A B 2 / +
+gold,1255,A B * 12 * C /
+gold,1256,A B * B +
+gold,1257,A 2 / B + A 2 / 3 / +
+gold,1258,C A B / B + - A B / - A -
+gold,1259,A 4 /
+gold,1260,C A B * 100 / *
+gold,1261,A C + B *
+gold,1262,A B C * -
+gold,1263,B A A 2 / + +
+gold,1264,C A B / /
+gold,1265,B 3 B * + 8 +
+gold,1266,A C A B - B / / -
+gold,1267,A B + C + 3 /
+gold,1268,A B * C + 7 /
+gold,1269,B C * A C * -
+gold,1270,A B C * -
+gold,1271,A B + 2 / C /
+gold,1272,C B A / *
+gold,1273,B 100 / A * C 100 / B 100 / A * * -
+gold,1274,B A A 2 / + -
+gold,1275,C A * B /
+gold,1276,A A 2 * +
+gold,1277,A D * B E * + C +
+gold,1278,A B * A + C -
+gold,1279,D A B - C - *
+gold,1280,30 B A + B + *
+gold,1281,2 A B + * A B + + C +
+gold,1282,A B * 2 /
+gold,1283,A A A * 100 / + 2 *
+gold,1284,D B C + -
+gold,1285,A 2 * B + C +
+gold,1286,C A B + /
+gold,1287,C D D + E + - F - F /
+gold,1288,A 2 * A 2 * 3 * + A +
+gold,1289,B A 6 * *
+gold,1290,A C * B D + D + -
+gold,1291,B C * C A * +
+gold,1292,A 60 * B - C -
+gold,1293,B C + D + 2 E * F / G * + A -
+gold,1294,C D * A B * - 5 /
+gold,1295,A B C * *
+gold,1296,A B C * D + +
+gold,1297,A B A * + 2 B A * * +
+gold,1298,C B A / +
+gold,1299,24 A + B + C *
+gold,1300,A B C * /
+gold,1301,A B * D /
+gold,1302,2 E * F F * + 2 E * 4 F * + +
+gold,1303,B A / 3 *
+gold,1304,B 30 - A /
+gold,1305,A B * C D * +
+gold,1306,A B * 2 /
+gold,1307,C B A + /
+gold,1308,A 3 / B +
+gold,1309,A 3 B * +
+gold,1310,A B C * + D -
+gold,1311,D B C + -
+gold,1312,B C * D A * -
+gold,1313,B A * C *
+gold,1314,C A B / *
+gold,1315,C 100 / 100 B / A 2 * * *
+gold,1316,A D + B - C -
+gold,1317,B B A - +
+gold,1318,A B + C + 2 / D + 2 /
+gold,1319,A B + C + D /
+gold,1320,A B C + 2 B * + C D + + - E +
+gold,1321,A B * C - B /
+gold,1322,C 60 * B / C 60 * A / +
+gold,1323,2 2 A * * 3 *
+gold,1324,C 24 B + /
+gold,1325,A D * B + C -
+gold,1326,A A 2 / + A 2 / 2 / + 3 /
+gold,1327,B D * A C * +
+gold,1328,B B C - + B C - B C - * + C + B C - +
+gold,1329,D B B * B C * + / 60 /
+gold,1330,D A C * /
+gold,1331,A B / C -
+gold,1332,A B 100 / A * + A +
+gold,1333,B C 7 - A * +
+gold,1334,A B - C /
+gold,1335,A D B * E C * + -
+gold,1336,C A B + A + 2 * A B + A + + -
+gold,1337,A A B - + A B - A + 2 / + D / C * 3 /
+gold,1338,C A B - /
+gold,1339,A B * C D * +
+gold,1340,B A * C /
+gold,1341,B A / 60 /
+gold,1342,B A - 1 2 / B * -
+gold,1343,E C * D C + - D -
+gold,1344,D B 100 / A * + C 100 / 1 2 / A * * +
+gold,1345,C A B + +
+gold,1346,B C + B +
+gold,1347,30 A B + -
+gold,1348,C A B + /
+gold,1349,A B - B -
+gold,1350,B A + A +
+gold,1351,2 D E * * A + B * C D E * * +
+gold,1352,A B * C /
+gold,1353,12 2 / B +
+gold,1354,A B * C /
+gold,1355,A 12 * B -
+gold,1356,A B C - -
+gold,1357,A B * C *
+gold,1358,A B * A -
+gold,1359,B A * C A * + D E + -
+gold,1360,A A 3 / B + -
+gold,1361,B B A + +
+gold,1362,A A 7 / - A 3 / - 2 +
+gold,1363,C A A 1 * 2 / + - B -
+gold,1364,2 A 2 * A + A 2 / + *
+gold,1365,C B * 100 / A *
+gold,1366,B 7 * A /
+gold,1367,A A 3 / - 24 -
+gold,1368,A B C + D + -
+gold,1369,A B + C D + -
+gold,1370,A B + C * B C * +
+gold,1371,B A + B +
+gold,1372,A 1 2 + /
+gold,1373,B A * C /
+gold,1374,C A B - D * -
+gold,1375,A B C + D 5 * + - E +
+gold,1376,A B C * D + E + -
+gold,1377,C A B + -
+gold,1378,A C * B +
+gold,1379,C A * B * A +
+gold,1380,B A + A +
+gold,1381,A C - B /
+gold,1382,A B - C *
+gold,1383,A 2 * B * A 2 * -
+gold,1384,1 2 / B A - * B +
+gold,1385,A 12 B * +
+gold,1386,B A * C 365 B - * +
+gold,1387,C A B * /
+gold,1388,B 2 * A - B +
+gold,1389,A B * C D * +
+gold,1390,A 2 / A + 2 / A 2 / + A +
+gold,1391,B C * A * C *
+gold,1392,A 4 / C / B /
+gold,1393,A C + B C / * B +
+gold,1394,12 24 * 24 * D E * F * -
+gold,1395,A B A 2 / + -
+gold,1396,B 2 / A - 2 /
+gold,1397,C 2 * A * B E C - D C - + * +
+gold,1398,A B + C /
+gold,1399,B A * A -
+gold,1400,B 0 + B 2 / +
+gold,1401,B A 2 / -
+gold,1402,A B + C /
+gold,1403,A B * C *
+gold,1404,A B * C D * +
+gold,1405,A B 100 * C / -
+gold,1406,A A * 7 *
+gold,1407,A B + B + 3 /
+gold,1408,A B * C B + -
+gold,1409,B 2 / A *
+gold,1410,A B - 2 * A -
+gold,1411,C A A B + + *
+gold,1412,A B - A +
+gold,1413,B A + 2 / A -
+gold,1414,A C - B * B 2 / -
+gold,1415,A 2 * F 2 * + D B * +
+gold,1416,9 A +
+gold,1417,D A B - C - + 2 C * +
+gold,1418,A C - B +
+gold,1419,B C + A *
+gold,1420,A B + 2 A * +
+gold,1421,A B C + -
+gold,1422,A B + C -
+gold,1423,B 2 / A 2 * /
+gold,1424,A B - B /
+gold,1425,A B 4 * -
+gold,1426,B A * A 2 * C * +
+gold,1427,B B C + + A /
+gold,1428,E A 100 / E * C 100 / E * + -
+gold,1429,C B 100 / C * - A +
+gold,1430,D E * F / A C * B / -
+gold,1431,B 4 * A +
+gold,1432,A 3 / 2 /
+gold,1433,C A B - A + -
+gold,1434,30 100 / A B - *
+gold,1435,A C + B /
+gold,1436,A D * B E * + C F * +
+gold,1437,C A B / *
+gold,1438,A 12 * B 12 * C + C B * + -
+gold,1439,A B * C *
+gold,1440,A A B / - A B / B - -
+gold,1441,B 2 * B A / / A -
+gold,1442,A 5 /
+gold,1443,C A B + A B + 2 * + -
+gold,1444,A C 12 * / B C 12 * / -
+gold,1445,A B C + -
+gold,1446,B A * C +
+gold,1447,B 2 / A 100 / B 2 / * - B 2 / B + +
+gold,1448,A A C / - B *
+gold,1449,A A B * + A B * 2 / +
+gold,1450,B A * B A * 4 / -
+gold,1451,A D * B /
+gold,1452,A A B * + A B * C - +
+gold,1453,A A * C / B *
+gold,1454,A 3 / A 3 / +
+gold,1455,B C + D E + -
+gold,1456,B C + A *
+gold,1457,B A / C A / + D A / + 60 /
+gold,1458,C D * E F * + A C E + - G * + B -
+gold,1459,A A 2 / + 1 + A A 2 / + 1 + +
+gold,1460,B C * D + A -
+gold,1461,E D + D + C + B + A +
+gold,1462,A B C * D E * + -
+gold,1463,C A A B + + * A -
+gold,1464,A 7 B * *
+gold,1465,C 2 - A * A 3 / + A B + +
+gold,1466,A A 2 * + 2 / 4 /
+gold,1467,C A A B + + -
+gold,1468,A B + 2 / 3 *
+gold,1469,A B - A 2 / -
+gold,1470,A A B * + A A B * + B / + B *
+gold,1471,A 3 / 2 /
+gold,1472,A C * B D * +
+gold,1473,A C B / 2 * * 2 /
+gold,1474,A 2 * 2 *
+gold,1475,A 4 /
+gold,1476,A B - 2 /
+gold,1477,C A B + -
+gold,1478,C A B * -
+gold,1479,C A * D B * + 2 *
+gold,1480,A C + B *
+gold,1481,A B C - B + -
+gold,1482,B C A / *
+gold,1483,365 A * 2 /
+gold,1484,60 3 * 60 A - + 60 B + +
+gold,1485,A B + C -
+gold,1486,A B C + B + -
+gold,1487,A 1 3 / A * -
+gold,1488,D A B - C + *
+gold,1489,A C + B A / 12 / *
+gold,1490,6 A *
+gold,1491,B A - 7 *
+gold,1492,A B * C D * -
+gold,1493,A B * C - B /
+gold,1494,A 7 2 - /
+gold,1495,A B + C + 3 /
+gold,1496,D A B * - C /
+gold,1497,60 A * C * B *
+gold,1498,A 60 * B /
+gold,1499,2 2 A * * B +
+gold,1500,B 12 * A - C 12 * -
+gold,1501,B A - A -
+gold,1502,A D * B E * + C E * +
+gold,1503,A B + C *
+gold,1504,A A / B A / +
+gold,1505,A B / C *
+gold,1506,D C A B * / *
+gold,1507,A B + C + D +
+gold,1508,A A A B * 100 / + A A B * 100 / + C * 100 / - -
+gold,1509,A B C + -
+gold,1510,A B 2 * B + -
+gold,1511,2 A * A +
+gold,1512,A B C + -
+gold,1513,C D / A B / -
+gold,1514,C A B + +
+gold,1515,E C 1 2 / A * + * B A + D * +
+gold,1516,A A B + + A C - +
+gold,1517,A A 4 * + A 4 * 2 / +
+gold,1518,B A 2 A * + 2 A * A / + *
+gold,1519,A A B + + C + D + E /
+gold,1520,B 2 * A B + +
+gold,1521,D D 2 * + D 2 * B - + D C + +
+gold,1522,A E D C * + -
+gold,1523,A 2 / A 3 / -
+gold,1524,C A * D B * +
+gold,1525,C C B 100 / C * + + C B 100 / C * + A + +
+gold,1526,A B - C -
+gold,1527,A A B C * - D E * + -
+gold,1528,B A * C A * + D A * +
+gold,1529,C D - A B + -
+gold,1530,A B + C + D *
+gold,1531,A 2 * A 2 / -
+gold,1532,C A B / /
+gold,1533,A 4 * A 2 * +
+gold,1534,A A 2 / B - +
+gold,1535,A B * C /
+gold,1536,B 2 / A +
+gold,1537,E 5 B * 2 B D * 100 / * - -
+gold,1538,A B + A 3 * +
+gold,1539,A B - C -
+gold,1540,A B + C *
+gold,1541,B A - 2 /
+gold,1542,B F + C E + +
+gold,1543,C B + A *
+gold,1544,12 12 + A - B - A / C /
+gold,1545,C 1 * 2 / 1 * 2 /
+gold,1546,F A B * A C * + A E * + D - -
+gold,1547,D 60 * B / A * D C * -
+gold,1548,B C + A * E + D + 60 /
+gold,1549,A B - C -
+gold,1550,A 2 / B + C -
+gold,1551,C B A / /
+gold,1552,A 5 * 7 *
+gold,1553,A B C + D + - 2 / D -
+gold,1554,C E + 60 / D B * 60 / +
+gold,1555,A B - 2 /
+gold,1556,A C / D * B -
+gold,1557,A C * B D * +
+gold,1558,C D * B * A *
+gold,1559,A C - B D - +
+gold,1560,A 60 * B -
+gold,1561,D 3 A * B + C + *
+gold,1562,A B * 60 /
+gold,1563,E A B C + D + - -
+gold,1564,C B B 1 * A / + +
+gold,1565,A C - 3 /
+gold,1566,A C 2 * B * +
+gold,1567,B A * C *
+gold,1568,C A 3 * * B *
+gold,1569,B C - A /
+gold,1570,D A B + C + *
+gold,1571,C A 3 * /
+gold,1572,C A B + -
+gold,1573,A B + C + D + E + 4 *
+gold,1574,B A + C 100 / B A + * -
+gold,1575,B A * C /
+gold,1576,B C * A /
+gold,1577,C B * D A * +
+gold,1578,2 A * 12 *
+gold,1579,B 60 * D 1 + /
+gold,1580,A D - B * D C * +
+gold,1581,A A 2 / A 3 / + -
+gold,1582,1 4 / A 2 / *
+gold,1583,A E G + -
+gold,1584,C A B * -
+gold,1585,E F - A B - C - D - -
+gold,1586,A 3 / A 3 / 3 / -
+gold,1587,C B A / /
+gold,1588,C B - A -
+gold,1589,A B + C /
+gold,1590,B C D * + C D * 2 * + E F * +
+gold,1591,A B * D C + - D -
+gold,1592,A B * 12 *
+gold,1593,B A + A * C + B A + - B A + / 100 *
+gold,1594,A B - C +
+gold,1595,C A B + -
+gold,1596,B A C * 100 / + D * 100 /
+gold,1597,A A 2 / B + -
+gold,1598,A B + C + D B + *
+gold,1599,A B + 2 *
+gold,1600,C A B * -
+gold,1601,A 2 * B + C *
+gold,1602,A 2 B * C D * + -
+gold,1603,A A 2 / + A 2 / B + +
+gold,1604,60 E * D C + -
+gold,1605,C B + D + A -
+gold,1606,A B - C /
+gold,1607,A A 4 + +
+gold,1608,A A B * 100 / -
+gold,1609,A B C + -
+gold,1610,B 12 * A - 2 /
+gold,1611,C A * 100 / C C A * 100 / C B * 100 / + - -
+gold,1612,A 2 / A + A +
+gold,1613,C A B + -
+gold,1614,C A B + *
+gold,1615,A B 100 / A * -
+gold,1616,A B C + D + E + -
+gold,1617,A B + A B + C * +
+gold,1618,A 2 * B 4 * +
+gold,1619,B 2 * A +
+gold,1620,A C A B / * -
+gold,1621,A 3 /
+gold,1622,B B 2 / + B 2 / A + +
+gold,1623,B 12 * B A * +
+gold,1624,B A * C *
+gold,1625,A 2 A * B - +
+gold,1626,A B - A B - *
+gold,1627,B A - 2 /
+gold,1628,B A * 2 * D C * +
+gold,1629,A A B * 100 / +
+gold,1630,C B * A -
+gold,1631,A B 100 / A * -
+gold,1632,A B / C D / +
+gold,1633,A B - C D + -
+gold,1634,A B + 3 +
+gold,1635,A C B + C + -
+gold,1636,A C * B A / *
+gold,1637,A B 4 * C 4 * + D 4 * + - C /
+gold,1638,A B + C + 2 C * + D *
+gold,1639,C A * A B - /
+gold,1640,2 B A + B + * B A + B + +
+gold,1641,C B A / *
+gold,1642,A B / C D / +
+gold,1643,C A 100 / C * - B 100 / C A 100 / C * - * -
+gold,1644,B A B / +
+gold,1645,A A * A B * + 2 /
+gold,1646,B A * 12 B - / C /
+gold,1647,B D * A / C *
+gold,1648,A B C * D E * + -
+gold,1649,A C + B - E + D -
+gold,1650,A 60 / B *
+gold,1651,A B C * -
+gold,1652,E B A * * F D C * * +
+gold,1653,12 A * B /
+gold,1654,A 2 A * + 2 A * B + +
+gold,1655,A A B / C - / B -
+gold,1656,B 2 B * A - +
+gold,1657,60 A / 60 B / +
+gold,1658,C B / A *
+gold,1659,A C - B -
+gold,1660,A B * C /
+gold,1661,C A D * E + -
+gold,1662,A D 60 * C / B / -
+gold,1663,A 12 * B + 7 *
+gold,1664,A B / C *
+gold,1665,B A 2 / /
+gold,1666,B 2 / B 2 / A + + B +
+gold,1667,C A B * -
+gold,1668,A B * 3 * 2 /
+gold,1669,C 100 * A B * /
+gold,1670,A B + C +
+gold,1671,B B *
+gold,1672,A 2 * B *
+gold,1673,B C + B A + -
+gold,1674,A B C + -
+gold,1675,B A + C +
+gold,1676,A 30 100 / A * - B 100 / A 30 100 / A * - * - 30 100 / A * +
+gold,1677,E D / E B / -
+gold,1678,A 4 / B 4 / + C B 4 / / + D B 4 / / +
+gold,1679,A B + B 2 * + 1 2 / B 2 * A B + + * +
+gold,1680,A B 5 / A * + B 5 / A B 5 / A * + * +
+gold,1681,A A B + + A B + C - +
+gold,1682,B D * C D * +
+gold,1683,B A C * /
+gold,1684,B 2 / A *
+gold,1685,A A 4 / -
+gold,1686,B C - D /
+gold,1687,2 A B + * A + 2 / C -
+gold,1688,B A * D C * +
+gold,1689,B D + F + A C + E + -
+gold,1690,A B + B 2 / + C -
+gold,1691,A B / 2 /
+gold,1692,B C * 60 / A /
+gold,1693,B A 1 + * B +
+gold,1694,A B + C + D *
+gold,1695,A 2 / B * A 2 / C * +
+gold,1696,B A * 5 * B B * +
+gold,1697,C A B * D / *
+gold,1698,A A B / - C *
+gold,1699,D A C * + B C * - 1 +
+gold,1700,D G * A D G * C / * B * + I *
+gold,1701,B C * B A - D * +
+gold,1702,B A - 2 /
+gold,1703,B A / C /
+gold,1704,2 B * 3 * 2 /
+gold,1705,A C / A B / -
+gold,1706,A B * C D * - E * F /
+gold,1707,B A * 100 / B + B +
+gold,1708,A C * C * B +
+gold,1709,12 A -
+gold,1710,A 2 * B -
+gold,1711,A A 2 * +
+gold,1712,A D * B D * + C D * +
+gold,1713,A D * B D * + C D * +
+gold,1714,A B C * - E D * +
+gold,1715,B A - 1 2 / A * - C -
+gold,1716,A A B - + C *
+gold,1717,A B + C A + + D B + A E - + +
+gold,1718,A B A * * B A * C / *
+gold,1719,A A 2 / - A 2 / 4 / -
+gold,1720,D A A B + + A B + 2 * C - + -
+gold,1721,A B + 2 * A -
+gold,1722,C A - B -
+gold,1723,B A *
+gold,1724,A 24 * B -
+gold,1725,C B B + + A + B +
+gold,1726,A B - C /
+gold,1727,A C A B + - +
+gold,1728,D C + B / 100 *
+gold,1729,A A B + + A B + 2 / + C / D *
+gold,1730,A B * C D * +
+gold,1731,A D B - C * +
+gold,1732,A B - C /
+gold,1733,B D C * -
+gold,1734,D A B - C D + / * B -
+gold,1735,1 2 / A 2 / * A 2 / +
+gold,1736,365 B * A * B *
+gold,1737,B 4 * A /
+gold,1738,E C * D * A /
+gold,1739,A 12 * B -
+gold,1740,C B + A - A *
+gold,1741,A C B * D + +
+gold,1742,A 2 / 2 / 2 /
+gold,1743,C B / A *
+gold,1744,C B + A + C -
+gold,1745,B A * C / 2 *
+gold,1746,A 4 / 3 *
+gold,1747,B C * B + C A * A + + 2 /
+gold,1748,C 7 A B * * /
+gold,1749,B A + B + B A + B + 2 * +
+gold,1750,A C + B C + +
+gold,1751,B C * A * D *
+gold,1752,A A B - + A A B - + C * A / -
+gold,1753,E B A * D C * + -
+gold,1754,A B * C *
+gold,1755,C A 100 / C * + A 100 / C A 100 / C * + * +
+gold,1756,B A - A B + / C *
+gold,1757,A A A * *
+gold,1758,C A B / /
+gold,1759,C D * A C D * * + A C D * * B - + 4 /
+gold,1760,A B 100 / A * +
+gold,1761,A A 3 / -
+gold,1762,2 A * B D * +
+gold,1763,2 B * A - A /
+gold,1764,A B + C + A B + C + A - +
+gold,1765,A D - B D - + C D - +
+gold,1766,C A * B C * +
+gold,1767,A B * C + D + E /
+gold,1768,A B * 2 /
+gold,1769,B A * C -
+gold,1770,A B / A C / +
+gold,1771,B D + C + A -
+gold,1772,A 2 B * +
+gold,1773,A B + C + 1 2 / *
+gold,1774,B A C - /
+gold,1775,B D * A + E * C +
+gold,1776,A C B * -
+gold,1777,B A 2 / * A 2 / -
+gold,1778,D D + A A + -
+gold,1779,A B + C -
+gold,1780,C B A / /
+gold,1781,A A 3 / B - +
+gold,1782,C B A / -
+gold,1783,A B + 2 *
+gold,1784,A B + C + D -
+gold,1785,2 A * A +
+gold,1786,C A - B /
+gold,1787,B 2 * A +
+gold,1788,A B - B /
+gold,1789,A C / B + C +
+gold,1790,B A C + *
+gold,1791,B D * A C * /
+gold,1792,C A B + -
+gold,1793,C 2 / B - A +
+gold,1794,1 A + A B * + A B * C * +
+gold,1795,A B - C +
+gold,1796,C B A * - 3 /
+gold,1797,A B + C + D + 4 /
+gold,1798,B 2 * A -
+gold,1799,A A 2 * + 2 / A -
+gold,1800,A A 3 / - A 5 / -
+gold,1801,A 12 3 / *
+gold,1802,B 12 A * / 2 /
+gold,1803,A 12 /
+gold,1804,B A + B +
+gold,1805,A 4 * B 4 * + 1 4 * +
+gold,1806,C 3 * A /
+gold,1807,A B + 2 /
+gold,1808,B 12 + A /
+gold,1809,A B + C + D *
+gold,1810,B A 2 * +
+gold,1811,A B * C +
+gold,1812,A C B * 100 / + A C B * 100 / + D * 100 / -
+gold,1813,A B * C + D *
+gold,1814,A 6 * 2 /
+gold,1815,A C - B /
+gold,1816,A B 100 / A * +
+gold,1817,A B + 2 /
+gold,1818,C C A + C A + B / - -
+gold,1819,C B + A -
+gold,1820,A B * C B * -
+gold,1821,A B - C /
+gold,1822,A 12 + A - A 12 + 8 / /
+gold,1823,B 2 A * *
+gold,1824,A B + C * D - C /
+gold,1825,C B / C A / -
+gold,1826,D 60 * A B + C + -
+gold,1827,C D C B / * + D C A / * -
+gold,1828,A B * C /
+gold,1829,A 4 * 2 B C + * +
+gold,1830,A A 3 / - A 4 / -
+gold,1831,A A B - + A C - +
+gold,1832,B 100 / A * C 100 / B 100 / A * * -
+gold,1833,A A B + / C *
+gold,1834,C 100 / B A + B + *
+gold,1835,C A * B /
+gold,1836,2 B * A -
+gold,1837,A C 2 A * + B - -
+gold,1838,A A B + + A A B + + C - +
+gold,1839,60 B / 60 A / -
+gold,1840,A 10 + B *
+gold,1841,B B C + + B C + C + +
+gold,1842,B A / C - A *
+gold,1843,A A 2 * + A 2 * 2 * + B -
+gold,1844,B A - 2 / A +
+gold,1845,C 60 * A B + /
+gold,1846,B B A * 100 / -
+gold,1847,A B / E * C / D *
+gold,1848,B C A - * 7 *
+gold,1849,A C / B * 3 * A C / B * 3 * C 100 / * -
+gold,1850,A C * B D * +
+gold,1851,A A 2 * + A 2 / +
+gold,1852,A 2 / 2 / 5 /
+gold,1853,5 D * B C * A + -
+gold,1854,A B 60 * B / -
+gold,1855,C B A * /
+gold,1856,A B - A B - 2 / -
+gold,1857,B 60 * A A B / + A B / A / + *
+gold,1858,A C * B -
+gold,1859,B A - 7 *
+gold,1860,A C A B / * -
+gold,1861,C 60 3 / -
+gold,1862,A B + C + D + E /
+gold,1863,C B A * /
+gold,1864,A B + C -
+gold,1865,A B * C -
+gold,1866,B C * A * B C * A * D 100 / * -
+gold,1867,B C C D + + -
+gold,1868,A B C * * D +
+gold,1869,A B A * + D /
+gold,1870,C A C + + B C * + B C * B - +
+gold,1871,2 A * A 2 / - 2 A * A 2 / - 6 / - A -
+gold,1872,C B + A -
+gold,1873,B 10 *
+gold,1874,B B 2 * + A /
+gold,1875,A B / 24 /
+gold,1876,B A + B A - -
+gold,1877,A 2 * 2 * 2 * 2 *
+gold,1878,A B * C *
+gold,1879,A C + B D + /
+gold,1880,A B C + -
+gold,1881,A 3 * B +
+gold,1882,A A 2 * +
+gold,1883,B 3 * A +
+gold,1884,A B + 5 /
+gold,1885,A B C * -
+gold,1886,A B C + D + - E +
+gold,1887,A B + C * B / D -
+gold,1888,A B * 2 /
+gold,1889,D A * E C * -
+gold,1890,B A / C *
+gold,1891,C A C B - - +
+gold,1892,A B C + D + -
+gold,1893,A B - 5 /
+gold,1894,A B + A B + 2 * C - + A A B + 2 * + -
+gold,1895,A B C + *
+gold,1896,C D + A - B +
+gold,1897,B A / C A / *
+gold,1898,B A - B +
+gold,1899,7 B * 7 A * +
+gold,1900,A C * A B 100 / A * - C * -
+gold,1901,B C / A /
+gold,1902,C B 2 / B + A + /
+gold,1903,A A 2 / + 2 * A A 2 / + +
+gold,1904,100 B - 100 C A / * -
+gold,1905,A C + D * A B * +
+gold,1906,C A + A B + A + +
+gold,1907,A D * B C - D * -
+gold,1908,A B C * *
+gold,1909,A B + E * C D + /
+gold,1910,C 60 * A / B *
+gold,1911,C A B / /
+gold,1912,A A 2 / A 4 / + -
+gold,1913,A A B * 100 / -
+gold,1914,A B + C + 2 /
+gold,1915,B A / 2 /
+gold,1916,D C * B / A *
+gold,1917,A B C + -
+gold,1918,A A B - +
+gold,1919,C A B + -
+gold,1920,A B / C -
+gold,1921,B B A / -
+gold,1922,A A B * 100 / + C +
+gold,1923,A B C + -
+gold,1924,A B B * 24 * * A 24 B * * +
+gold,1925,A B 2 A * - 2 / *
+gold,1926,A B * C A 2 / * +
+gold,1927,A B + C D + + E F + +
+gold,1928,A 2 A * +
+gold,1929,B C + A /
+gold,1930,A A 1 * 4 / - A A 1 * 4 / - 2 / -
+gold,1931,A C * B D * +
+gold,1932,A B * C *
+gold,1933,A B / C / B /
+gold,1934,B C * A *
+gold,1935,B A * 2 / B -
+gold,1936,C A B B + B + * 4 B * + +
+gold,1937,D E * A B + C + -
+gold,1938,A B * 2 / A B * 2 / 3 / -
+gold,1939,C B * A +
+gold,1940,B B C + / A * A B B C + / A * - -
+gold,1941,A A 2 / B + +
+gold,1942,A 3 / B *
+gold,1943,A A * 2 * B *
+gold,1944,B B 2 * + B 2 * 2 * + B 2 * 2 * 2 * +
+gold,1945,A C * B *
+gold,1946,C A B + -
+gold,1947,C B * A -
+gold,1948,B A - A 2 / -
+gold,1949,A B + A A B + * +
+gold,1950,C B A / *
+gold,1951,A A 3 / A 4 / + B + - 2 B * +
+gold,1952,B D C / * A *
+gold,1953,A B * C D * -
+gold,1954,B A + 2 * A *
+gold,1955,6 2 / B +
+gold,1956,B C / 100 * A - B C / 100 * B - +
+gold,1957,A B * 60 D + +
+gold,1958,A 3 -
+gold,1959,B A A * /
+gold,1960,D A B * - C /
+gold,1961,A E - B * C F - D * +
+gold,1962,B A B 2 / + 2 / +
+gold,1963,B B 2 / A + -
+gold,1964,A B + A A * B + +
+gold,1965,A 2 / B 2 / -
+gold,1966,A B C + *
+gold,1967,A B 2 * - B - C /
+gold,1968,A A 2 / B 3 / + -
+gold,1969,60 B * A -
+gold,1970,A 2 / 2 / B -
+gold,1971,C A + C B + + C +
+gold,1972,B C * A /
+gold,1973,B A * A +
+gold,1974,A 1 - C * B + B *
+gold,1975,C A B + 2 / /
+gold,1976,3 2 / A * A +
+gold,1977,D E F + - C /
+gold,1978,B A - 2 /
+gold,1979,C B + A + 3 /
+gold,1980,B A B + / C *
+gold,1981,B 2 * 5 / B 5 / -
+gold,1982,A B - C - D E / F * +
+gold,1983,C A / B C A / * +
+gold,1984,A B * B C * +
+gold,1985,A A 3 / -
+gold,1986,B A * C -
+gold,1987,2 A * B 100 / 2 A * * +
+gold,1988,2 B A + *
+gold,1989,A B + B +
+gold,1990,A A * B B * + B + B B * *
+gold,1991,A B * C *
+gold,1992,C A B + -
+gold,1993,A 60 * B / C /
+gold,1994,A C * B D * + E +
+gold,1995,A C - B /
+gold,1996,C C B / 2 * A - -
+gold,1997,A A B - +
+gold,1998,A 7 * B *
+gold,1999,B 100 / A * C 100 / B 100 / A * * -
+gold,2000,C B A + + 2 *
+gold,2001,A B + B A - *
+gold,2002,A A 2 + + A 2 * + A 2 / +
+gold,2003,B E * A B + C + E D * + -
+gold,2004,A A B + + A B + 4 / +
+gold,2005,30 C - B * D - D -
+gold,2006,C A - B /
+gold,2007,2 A * B 2 / +
+gold,2008,A D - B 2 D * - + C +
+gold,2009,A B + C 7 * +
+gold,2010,A B + 2 /
+gold,2011,A 2 * C *
+gold,2012,C A B A * + -
+gold,2013,A A 7 / - 2 / B -
+gold,2014,C D * C A * 100 / D * -
+gold,2015,A B + C + D + E /
+gold,2016,A A B + / C *
+gold,2017,A C * A + B + C /
+gold,2018,A D C * -
+gold,2019,12 A +
+gold,2020,A B + C + 3 /
+gold,2021,A B C * *
+gold,2022,A B + C + D E + + D + E +
+gold,2023,B 1 2 / A * /
+gold,2024,2 A * B C * + B +
+gold,2025,A A B + + A B + C - +
+gold,2026,B 12 A / * D 12 C / * +
+gold,2027,A B C * + D E * -
+gold,2028,C A * B A * /
+gold,2029,A 4 / A 4 / +
+gold,2030,A B + C /
+gold,2031,A B * C /
+gold,2032,D A B + C - -
+gold,2033,C A D B - * -
+gold,2034,A D / B D / + C D / +
+gold,2035,A B 100 / A * -
+gold,2036,C B A - /
+gold,2037,C A B - C - D / -
+gold,2038,B C 12 A * * +
+gold,2039,A B + C + 3 D E + * + F /
+gold,2040,B F * C F * + D F * +
+gold,2041,D A B + C + -
+gold,2042,A 1 - 2 / 1 + B *
+gold,2043,A B 2 * -
+gold,2044,A B 60 * * C *
+gold,2045,A B C * - D -
+gold,2046,A A B * + A A B * + C - +
+gold,2047,B D / A C / +
+gold,2048,D C + B + 2 *
+gold,2049,A 2 / 7 - 7 -
+gold,2050,E 10 E + * 10 E + + 10 +
+gold,2051,B A + C + 2 * C -
+gold,2052,C B A - -
+gold,2053,B A * A C 60 / * *
+gold,2054,A 7 * A B + 7 * +
+gold,2055,A B C + -
+gold,2056,C D + A C - B / /
+gold,2057,A 10 * B C - D * - C /
+gold,2058,A B D + -
+gold,2059,A B - 2 / C +
+gold,2060,B C + A /
+gold,2061,A B D * - C /
+gold,2062,A 2 / B * A 2 / C * +
+gold,2063,C A * B A 2 * * +
+gold,2064,C B - A -
+gold,2065,C A B + -
+gold,2066,A B * C D * + E -
+gold,2067,B 2 * A + B -
+gold,2068,A E 2 - 2 / /
+gold,2069,B C + A /
+gold,2070,C A B / /
+gold,2071,C A * D B * +
+gold,2072,C B C * + A B C * + + A B C * + 2 * +
+gold,2073,A A 4 / + A 4 / 2 / +
+gold,2074,B B B * + B B * B B * * +
+gold,2075,A B * C D * + E /
+gold,2076,A B + 2 *
+gold,2077,A C B * 100 / +
+gold,2078,A 3 * B B * + C A * +
+gold,2079,B A + 7 *
+gold,2080,B A - 10 *
+gold,2081,C 6 + 2 / B +
+gold,2082,A B * D C * + E +
+gold,2083,A A 3 / - B /
+gold,2084,A 6 -
+gold,2085,B A * C A * +
+gold,2086,D C - B * A B * + A *
+gold,2087,B A + B +
+gold,2088,A C * B D * +
+gold,2089,A B /
+gold,2090,A B * C - A /
+gold,2091,A C / 60 * A B / 60 * - 60 +
+gold,2092,B A / 100 * B B A / 100 * 2 / + -
+gold,2093,E A + B -
+gold,2094,A B * C -
+gold,2095,A 1 * 2 /
+gold,2096,C A 4 / 10 + /
+gold,2097,A B C * -
+gold,2098,100 A / B * B -
+gold,2099,1 2 / B A - *
+gold,2100,A 2 * B *
+gold,2101,A B - 2 / A B - 2 / B / -
+gold,2102,B 2 * A +
+gold,2103,B D * A C * +
+gold,2104,A A B * 100 / - 12 2 / *
+gold,2105,A B * C /
+gold,2106,E A C * B D * + *
+gold,2107,A B / 7 /
+gold,2108,D A A B + / C * /
+gold,2109,A B C * /
+gold,2110,B C + A /
+gold,2111,B E 2 * - A D - E - + C +
+gold,2112,2 12 * A *
+gold,2113,D A 2 * C B - * B A * + + 2 /
+gold,2114,A B B 3 * + - C -
+gold,2115,E A B C * - - D /
+gold,2116,C A B * *
+gold,2117,A B - A B - 5 / - A B - A B - 5 / - 3 / -
+gold,2118,A B * C +
+gold,2119,A B + C + D + E + F +
+gold,2120,A B A * + C B A * * +
+gold,2121,A B 4 / + A B 4 / + 3 / -
+gold,2122,A B B + C + C + -
+gold,2123,D A B + C + * 60 /
+gold,2124,C C A / B * +
+gold,2125,A B + A B + C * +
+gold,2126,A A 4 / -
+gold,2127,7 4 + 4 + 7 + A *
+gold,2128,A A 2 * + A 2 * B - +
+gold,2129,A B * 7 * A B * C - 7 * +
+gold,2130,B A / C *
+gold,2131,7 A * D 2 * B C * + -
+gold,2132,A C * B A * + C * D *
+gold,2133,1 60 * 1 60 * 1 / * B 100 * A / /
+gold,2134,C A B + A A * + -
+gold,2135,A 2 * B 12 / /
+gold,2136,B C 100 / B * D 100 / B * + - D 100 / B * - C 100 / B * -
+gold,2137,A B D - C D - + D + -
+gold,2138,A B C + -
+gold,2139,A B 4 * - 4 /
+gold,2140,A A * A A * B - + A -
+gold,2141,A B * C -
+gold,2142,A 60 * B C + D + E + -
+gold,2143,5 B * 100 A + +
+gold,2144,A B + C + D E - /
+gold,2145,A B * A B * C * + A +
+gold,2146,A B - C 100 / A B - * - D 100 / A B - C 100 / A B - * - * -
+gold,2147,A 2 * A 2 / + A +
+gold,2148,B C * A * B C D - * A * -
+gold,2149,B A + C + 3 / A -
+gold,2150,B B A * C A * + *
+gold,2151,A B 100 / A * -
+gold,2152,A B / B C 100 / B * - *
+gold,2153,B A - D C * - E F - F G * 100 / - -
+gold,2154,A B * 2 / A B * 2 / C * +
+gold,2155,A B - C 7 * *
+gold,2156,B A B * + A B * 2 / +
+gold,2157,A B + C /
+gold,2158,A A B + + A B + C - +
+proof,2,A B + 2 B * +
+proof,4,A B 1 - * C -
+proof,5,A 2 * B *
+proof,6,A 2 / B *
+proof,8,A B - C -
+proof,9,C D B * A / -
+proof,10,A 3 * B C 2 * + /
+proof,12,A B - 2 B * -
+proof,13,A B + C /
+proof,15,A 2 B * -
+proof,16,A B C * +
+proof,19,A B + C *
+proof,20,A 2 / A 2 / 2 / -
+proof,23,A 3 * A 2 * +
+proof,24,C A B * /
+proof,25,A 2 A * + 2 A * B - +
+proof,26,A B * C A * +
+proof,27,A 3 3 * 3 * /
+proof,28,A B 1 C 100 / - * -
+proof,30,A A B - + A B - C + +
+proof,32,A C * B C * -
+proof,34,A B * C * D *
+proof,35,A C * B *
+proof,36,A B * C + A B * C + 2 / - D +
+proof,37,E A B + C + D + -
+proof,38,A 2 / 2 /
+proof,39,A B * C * D -
+proof,41,A B * C D * + E F * +
+proof,42,A B + C /
+proof,44,A B - C + D +
+proof,47,A B + C + D *
+proof,51,A B + C -
+proof,52,A 1 B 100 / - *
+proof,55,C A * D B * + E +
+proof,57,A A B - +
+proof,58,C A A 2 / B + + -
+proof,61,A 12 * A 12 * 2 / +
+proof,62,A 2 * A -
+proof,63,A B * C *
+proof,66,A 1 B 100 / + *
+proof,68,A C * B -
+proof,70,A B + C + 2 /
+proof,73,A 2 / B -
+proof,74,A C - B *
+proof,77,A B - C -
+proof,78,A B * C /
+proof,80,A 2 * 3 /
+proof,81,A B - C -
+proof,84,A B - C - A 2 / -
+proof,88,A B 30 * -
+proof,89,A B * C B * -
+proof,92,A B + 7 + C -
+proof,94,A B * C *
+proof,96,A A 2 / - A 2 / 2 / - A A 2 / - A 2 / 2 / - 3 / -
+proof,98,A B * 2 * C *
+proof,101,E A C * B * D / *
+proof,102,A B / 60 * C -
+proof,103,A 2 2 * 2 * 2 * 2 * /
+proof,104,A A 2 * +
+proof,105,A B + C + 3 /
+proof,107,A A 2 / + A 4 / + A 8 / +
+proof,108,D A B * C * - C /
+proof,109,A B * C D * +
+proof,111,A B + C +
+proof,114,A A 2 / +
+proof,115,A B + 7 /
+proof,116,A B 100 / A * -
+proof,117,A B + A +
+proof,119,A B - C -
+proof,121,C D A / * E B / *
+proof,122,A B + B +
+proof,124,B 1 A 100 / - * C /
+proof,125,A 3 *
+proof,126,A 2 * 2 +
+proof,127,A D *
+proof,128,A B * C - D -
+proof,129,A B C * -
+proof,130,A 5 * B 2 * +
+proof,133,A C * B D * +
+proof,134,A B + C -
+proof,135,A 2 / A 6 / -
+proof,136,D A B * - C /
+proof,140,B A - C -
+proof,143,A B + C +
+proof,145,A C * B +
+proof,147,A B - C /
+proof,150,A B * C -
+proof,151,A A B + + A B + C - + A B + C - D + +
+proof,154,A B - C /
+proof,156,A B 60 / *
+proof,158,A 2 / B *
+proof,160,A B - C /
+proof,165,A A + B +
+proof,166,B A 4 * +
+proof,167,A D /
+proof,170,A B 100 / A * + C 1 D 100 / - * +
+proof,171,A C * B D * +
+proof,172,A 2 * B 4 * +
+proof,177,A C B / *
+proof,178,E A B + C + D + * F -
+proof,180,A A 2 / +
+proof,184,A A B + + A A B + + C - +
+proof,187,A B 100 / A * - 2 B * 100 / A * -
+proof,188,A B * 2 / 1 1 3 / - *
+proof,191,A B + C +
+proof,194,A 2 * A +
+proof,195,D A B + C + -
+proof,197,A C * B *
+proof,199,A B * C - D *
+proof,201,A 1 1 2 / - 1 3 / - *
+proof,203,A D B - C / +
+proof,204,A C B * -
+proof,206,A B * C - D /
+proof,207,A B * C +
+proof,210,C A B * /
+proof,211,B A 2 / /
+proof,212,A A 3 / - A 3 / 2 / -
+proof,213,A 2 * B *
+proof,216,A B * C - C 2 * -
+proof,220,D A + B + C -
+proof,221,A 2 / B -
+proof,222,B A + C +
+proof,227,A B 2 * C + *
+proof,228,A B - C -
+proof,233,A B + C + D -
+proof,236,A B - C - 2 A * +
+proof,237,A C * B C D + * +
+proof,238,A B C * - A B C * - 2 / -
+proof,240,A C * 2 * 60 /
+proof,242,A B + C -
+proof,246,A 60 * 2 * B +
+proof,247,A C B - * B /
+proof,249,A B / 7 *
+proof,258,A B + C +
+proof,259,A B - C - D - E /
+proof,262,A B C + *
+proof,264,A C * A B - D * +
+proof,265,A 7 * B +
+proof,266,C A + B +
+proof,269,A C * B /
+proof,270,A 2 / 2 /
+proof,271,A B * C +
+proof,273,A B * C - D - E -
+proof,274,A B - C -
+proof,275,A B + C + D -
+proof,276,A C * B /
+proof,278,A B + C /
+proof,279,A B - C D * -
+proof,280,A 12 * B 12 * -
+proof,281,A 2 / 3 /
+proof,282,A B - C -
+proof,285,A B C - /
+proof,286,A B C * -
+proof,287,A B - C + A -
+proof,288,A B * B +
+proof,290,A B * C *
+proof,296,A B + C -
+proof,298,A 3 A * + 3 A * B + +
+proof,301,A 2 * A +
+proof,302,C A - B +
+proof,304,C D * A B * C * -
+proof,306,A B * C *
+proof,309,A B * C D * +
+proof,311,A B C + *
+proof,312,A 2 / B /
+proof,313,A 2 / B /
+proof,314,A B * C -
+proof,315,A 3 2 - *
+proof,317,A C * B C * +
+proof,320,A B C * -
+proof,322,A 0 C - * B +
+proof,323,A 6 * A B - + C +
+proof,324,A C * B D * + 100 /
+proof,328,A A 4 / - A A 4 / - 5 / -
+proof,329,B 1 A 100 / - *
+proof,330,A B C * +
+proof,331,A B C + / B * A B C + / C * -
+proof,332,B A C * /
+proof,336,A B - C -
+proof,337,C A B * -
+proof,339,C D B * - A /
+proof,342,A B * C B * -
+proof,343,A C - B /
+proof,347,B 3 / A /
+proof,355,C A B + /
+proof,356,A B - C -
+proof,357,A B + C D + -
+proof,359,A B - C /
+proof,361,A B A * +
+proof,362,A B * C D * -
+proof,365,A 2 A * +
+proof,366,B A 100 / B * -
+proof,367,A A 4 / - A 2 / - B -
+proof,368,B D - A C - -
+proof,373,A 2 / B 2 / +
+proof,375,A B C * * B C * +
+proof,376,A B - C -
+proof,377,A B - C - D -
+proof,379,A B C * /
+proof,380,A 4 A * + B +
+proof,385,A 2 * 2 *
+proof,386,A B D C / * +
+proof,388,A B * C -
+proof,390,A B * C * 100 /
+proof,391,A A B - + A B - C + + A A B - + + D -
+proof,392,A B - C - A / 100 *
+proof,398,A 2 A * + B +
+proof,399,A A B + / 100 *
+proof,400,A 2 A * B - + 2 A * C + +
+proof,401,C A - B -
+proof,402,A B - C -
+proof,403,A C * B D * +
+proof,404,A B + C + D + E + 5 /
+proof,405,A D * B E * + C F * +
+proof,406,A B + C + E + F -
+proof,407,A B + C -
+proof,408,A 2 A * +
+proof,409,A A * B C * -
+proof,411,A B - C + D -
+proof,414,A 1 4 / * 1 2 / *
+proof,415,D 12 * B * C +
+proof,416,A 2 A * + B +
+proof,418,A B - C -
+proof,421,A 3 /
+proof,423,A B A * +
+proof,424,A B * C *
+proof,425,2 A * 1 1 2 / - 1 + *
+proof,427,C A * A B + /
+proof,430,A 4 /
+proof,431,A 2 A * +
+proof,433,A B * C +
+proof,434,A B 2 * +
+proof,435,A B * 2 *
+proof,442,A D * B E * + C F * +
+proof,447,A B * C D * + E A C + * +
+proof,448,A B * C /
+proof,449,A B + B C - +
+proof,450,A B - C -
+proof,451,A B C - -
+proof,453,A 7 * B 7 * +
+proof,454,A 2 B * +
+proof,455,A B - C - D / 2 +
+proof,457,A B - 2 B * - 4 B * - C -
+proof,460,A B - C +
+proof,461,A B - C 7 * -
+proof,463,A A 4 / - A 2 / - B -
+proof,466,A 60 * B /
+proof,468,A B - C -
+proof,470,A 3 * 2 *
+proof,472,A 2 / 1 4 / *
+proof,473,A 3 1 - *
+proof,474,A B * C D + *
+proof,475,C B A / *
+proof,476,A A B + + A B + C + + A B + C + D - + E -
+proof,477,B 12 * A -
+proof,479,A 2 * B *
+proof,483,A 7 * B *
+proof,488,B A 5 * +
+proof,490,D C * E + A B * -
+proof,492,A 4 1 + /
+proof,493,A B * 2 *
+proof,494,A A 2 / - A 2 / 2 / -
+proof,495,A E * C D * B * -
+proof,496,A B + C -
+proof,497,A 2 B * - B -
+proof,500,A B A - -
+proof,501,A C * B C * +
+proof,503,A A B + + 2 A B + * +
+proof,504,C 1 A 100 / + * 1 B 100 / - *
+proof,506,A 60 * B - C - D -
+proof,507,A D B * - E C * -
+proof,511,A B * 7 *
+proof,515,A B - C - D -
+proof,516,A B * C -
+proof,517,A A B - +
+proof,518,A A 4 / - A A 4 / - 5 / -
+proof,520,B A C * /
+proof,521,A B - C /
+proof,522,A B - 2 A B - 2 / 2 / * -
+proof,523,D A * E B * + F C * +
+proof,525,A B - B C + - D -
+proof,530,B 1 A 100 / - *
+proof,535,A 2 * 2 / B 2 * 2 / +
+proof,537,A B * C *
+proof,540,A B * A C * + A D * +
+proof,541,A B - A B - 2 / - C -
+proof,543,A B - C - D -
+proof,544,A B * C -
+proof,547,A B - 12 /
+proof,550,A A B * +
+proof,553,A B + C + 7 D * - 7 E * - 7 F * -
+proof,555,C B A - *
+proof,556,A C * B *
+proof,558,A C * B C * +
+proof,559,A B + 2 C * - 2 /
+proof,560,A B * C *
+proof,561,A B + C -
+proof,562,A 2 A * +
+proof,563,A B * C /
+proof,564,A B * C C D + + C D + E + + F + -
+proof,565,D A - B - C -
+proof,568,A D * C D B / * +
+proof,569,A 12 * B /
+proof,570,A B / C *
+proof,571,D A * C * B /
+proof,572,A A B / +
+proof,573,D E F * -
+proof,574,A A 4 / - B + B 3 / -
+proof,575,A 7 * B - C - D - E - F - 2 /
+proof,576,A C * B *
+proof,579,A B - C -
+proof,585,A 1 B 100 / - *
+proof,586,B A / 100 *
+proof,587,A B - C +
+proof,589,A D * B /
+proof,590,C A D * - B /
+proof,598,A B * 2 *
+proof,600,A B * C *
+proof,602,A C - B /
+proof,607,A B * C D * +
+proof,608,A 2 A * +
+proof,609,A 1 B 100 / + *
+proof,610,A A 3 / -
+proof,615,A B 100 / A * - C 100 / A * -
+proof,616,A 60 * B C + /
+proof,618,A 2 * A +
+proof,619,A B - C -
+proof,623,A B C * - D - E - F - G +
+proof,624,A B * A B * +
+proof,627,A B * C *
+proof,629,A A B + + A C + +
+proof,630,A B 12 * -
+proof,637,A 2 * 2 * 2 * 2 *
+proof,638,A B + C + D - E -
+proof,641,A B - C -
+proof,642,B A C * /
+proof,643,A B * C +
+proof,644,A B * A *
+proof,645,A C * B D * +
+proof,646,A 2 A * +
+proof,647,C A / C B / -
+proof,651,A 5 * B 2 * +
+proof,652,A B * 100 / C /
+proof,653,A 2 * 7 * 60 /
+proof,656,A B * C * 7 *
+proof,657,B B A / -
+proof,658,A B - C - D /
+proof,661,A 2 A * +
+proof,665,A D * B - C 100 / A * D * -
+proof,667,A B + C + 3 /
+proof,669,A B - A B - 2 / -
+proof,670,A B * 24 * C /
+proof,672,A B + A +
+proof,673,A 2 / B -
+proof,674,A B / A C / -
+proof,677,A A B * 100 / +
+proof,678,A B * C * D E * F * /
+proof,679,A 2 A * + A 2 A * + B - +
+proof,680,A B * 7 *
+proof,681,B C 2 B * * +
+proof,684,A B - C - D -
+proof,688,A C B / *
+proof,689,A B + C +
+proof,690,A B - C - D + E +
+proof,691,B C + A -
+proof,692,C B - A -
+proof,693,A B C * -
+proof,694,A B - C - 2 B * -
+proof,697,D A B + C + -
+proof,699,B A - 2 A * -
+proof,701,A 2 * 7 *
+proof,702,A B * C * 7 *
+proof,704,A B * C *
+proof,706,A B * C /
+proof,707,D A B + C + -
+proof,709,A 2 * B -
+proof,712,A B - C + D -
+proof,713,C 60 * A B + /
+proof,714,A B + C +
+proof,716,A B * B +
+proof,717,A B - C -
+proof,720,A B + B C + +
+proof,721,A C - B +
+proof,723,A B * C -
+proof,725,A A B - +
+proof,726,A B + C -
+proof,727,B C * A C * -
+proof,729,A 2 / B -
+proof,730,A B C * +
+proof,731,A B * C D * +
+proof,732,A B D * + C 2 D * * +
+proof,735,A B - E D * C - /
+proof,737,A B * C * D *
+proof,740,A B - C -
+proof,741,A C * B D * +
+proof,742,A B * C - D - E B * -
+proof,743,A B * C - A -
+proof,744,A E * B + C + D +
+proof,746,A 2 / B / A 2 / C / +
+proof,749,A B * 7 *
+proof,750,A B * C *
+proof,751,A A 2 / +
+proof,754,A B * C /
+proof,759,A A 2 / + 3 A A 2 / + * +
+proof,761,A 2 A * +
+proof,762,A B 2 * +
+proof,764,A 2 / 2 / 2 / 2 / 2 /
+proof,765,A 2 * A +
+proof,771,A A 2 * + B +
+proof,772,A C * B -
+proof,774,A 1 B 100 / - *
+proof,775,A B + C -
+proof,777,A C D * B * * E *
+proof,779,A B * C /
+proof,783,A B + C + A B + C + D / +
+proof,788,A C * B *
+proof,790,D A - B - C -
+proof,791,A B - 2 B * -
+proof,792,A B - 2 /
+proof,794,A B 2 * +
+proof,795,A B 2 / *
+proof,796,A B C * -
+proof,799,A B - B C + -
+proof,800,A B 3 / *
+proof,801,A 1 B 100 / - * C -
+proof,804,C A B * /
+proof,806,A 3 B * +
+proof,807,A B * C D * + F +
+proof,808,A B * C *
+proof,810,A B * 2 *
+proof,812,A B * A C * +
+proof,814,D A - B - C -
+proof,816,A 4 / B -
+proof,817,A 3 /
+proof,819,A B C * - D E * -
+proof,820,A B 4 / *
+proof,827,C D * A B * -
+proof,830,A B + C /
+proof,831,C A B + B 2 / + *
+proof,832,C A - B -
+proof,833,B A - B 3 / -
+proof,834,A B + A 2 / + B 2 * +
+proof,836,A B * C -
+proof,839,A 12 * B -
+proof,840,A B - 2 /
+proof,841,A 1 2 3 / - *
+proof,846,A B - C -
+proof,847,A B * 60 * C *
+proof,849,A B - 2 B * -
+proof,850,A B C * *
+proof,853,A 12 * C * B 12 * /
+proof,856,A A B - +
+proof,857,A C * B 1 * +
+proof,858,A 2 A * +
+proof,859,2 A B - *
+proof,860,A B 2 / C 2 / + *
+proof,861,A 2 A * + A 2 / +
+proof,862,A C * B D * +
+proof,863,A B C * - D -
+proof,864,A 2 / 2 /
+proof,866,A B * C *
+proof,867,A C * B +
+proof,869,A A 2 / +
+proof,871,A 2 A * + 2 A * B - +
+proof,872,A 2 / B -
+proof,875,A B A * +
+proof,878,A B * C +
+proof,879,A B - B 2 / -
+proof,880,C A - A B + -
+proof,881,A 2 / B -
+proof,882,A A B - +
+proof,883,D A * E B * + F C * +
+proof,885,A B * C *
+proof,886,A B - C - B C + 2 / +
+proof,887,A C * B C * +
+proof,889,C A B * - 2 /
+proof,890,D A B + C + -
+proof,892,A C * B -
+proof,894,A B - A B - 4 / -
+proof,895,B C A / *
+proof,897,A 2 A * + B + 2 B * + A 2 / +
+proof,899,A C - B /
+proof,902,A B + C + D +
+proof,903,A C B * -
+proof,904,A B C * - D /
+proof,905,A B * C *
+proof,907,E A B C * + D + /
+proof,910,A B * C D * -
+proof,912,A B 2 / C * +
+proof,913,B 7 * A -
+proof,915,A B 2 B * + *
+proof,917,A B - C -
+proof,918,A B * C *
+proof,919,A B * C D * +
+proof,922,A B - C -
+proof,923,C D 60 * * A B + /
+proof,924,A 2 / B +
+proof,925,A B + C - D +
+proof,930,A B + C - D + E -
+proof,932,A B - C -
+proof,933,A B * 5 1 + /
+proof,934,A A B - +
+proof,936,A B + C + D *
+proof,938,A 12 * B + C 12 * D + -
+proof,940,A 4 /
+proof,941,A 2 * A 3 * + A 2 * -
+proof,942,A 2 * 2 * A 2 * + A +
+proof,945,A B 2 / +
+proof,946,A B / C *
+proof,947,A B C + /
+proof,950,A B C + /
+proof,951,A 1 1 3 / - 1 4 / - *
+proof,957,A B - C +
+proof,959,A B * C D * +
+proof,962,A B * C * D E * -
+proof,965,A B C * /
+proof,966,A B * C D * + E /
+proof,968,A B - C - D -
+proof,969,A B - A B - 2 / +
+proof,970,A B * C +
+proof,971,A A 2 / + B +
+proof,974,A 1 B 100 / + * 1 C 100 / + *
+proof,978,A B + C + 2 *
+proof,980,A B * 12 /
+proof,981,B A 4 * +
+proof,982,A B - C *
+proof,983,A B * C D * -
+proof,984,D E * F * 60 /
+proof,987,A B + C +
+proof,990,3600 A /
+proof,993,C A B * -
+proof,996,A B + 365 * 2 /
+proof,998,A B - C -
+proof,999,A B * C -
+proof,1002,A C * B *
+proof,1004,A 2 B * + B 2 / +
+proof,1006,A 1 B 100 / - * C -
+proof,1007,A C B / -
+proof,1009,A B - C + D - E + F +
+proof,1012,A E * B F * + C G * + D H * +
+proof,1013,A 2 A * + A 2 A * + 2 / B + -
+proof,1017,A 12 * B + C -
+proof,1019,A B - C -
+proof,1020,2 A * 2 *
+proof,1023,2 A B + *
+proof,1025,C A - B -
+proof,1026,A C * B * 100 /
+proof,1031,B B A * +
+proof,1034,A C - B + D -
+proof,1036,A A 2 / +
+proof,1038,A 12 * B * C -
+proof,1039,A A 2 * + B A 2 * * +
+proof,1041,A B + 3 A * +
+proof,1042,A B 2 * *
+proof,1043,C B A - *
+proof,1044,A B + C +
+proof,1045,A A 2 / +
+proof,1047,A B * C +
+proof,1048,A 2 A * + A 2 A * + + B 100 / A 2 A * + A 2 A * + + * +
+proof,1052,A C * B -
+proof,1054,A B + B 2 / +
+proof,1056,A B * 2 /
+proof,1057,A B * C /
+proof,1059,A 2 / B *
+proof,1060,A B * 60 * 7 *
+proof,1061,A A B + + A B + C - +
+proof,1062,A B + C +
+proof,1063,A B + C + D + E -
+proof,1065,A B C * - D -
+proof,1069,A B 2 / /
+proof,1070,A B - A 2 / - A 4 / -
+proof,1071,A B - C - 2 /
+proof,1072,A 1 B 100 / - *
+proof,1077,A B + C + D -
+proof,1079,A A B - +
+proof,1081,A 2 * B *
+proof,1083,A B + C +
+proof,1085,A B - 2 B * -
+proof,1091,C B * D A * -
+proof,1099,A 1 1 4 / - * 4 5 / *
+proof,1101,A 3 / A B + 3 / + A C - 3 / +
+proof,1103,A A B + + C -
+proof,1105,A 3 * B * 60 /
+proof,1108,A B C * -
+proof,1109,A B + C -
+proof,1110,A B + C -
+proof,1111,A B * C -
+proof,1114,A B * A C * 2 / B * + D +
+proof,1116,A B + C + C + D + 5 /
+proof,1119,A 2 A * + B + C +
+proof,1121,A C * B D * +
+proof,1124,A 2 * 2 * B /
+proof,1126,A A B - +
+proof,1127,A C * B D * +
+proof,1128,A B * C * D *
+proof,1129,A B + C -
+proof,1130,A 2 / B -
+proof,1133,A B + A +
+proof,1134,A B * C +
+proof,1135,A B - B 2 * - B 4 * - B 8 * -
+proof,1137,A 1 2 + / 2 *
+proof,1139,A B 7 * -
+proof,1143,A 2 * B *
+proof,1146,A 2 A * +
+proof,1147,A B + 3 B * +
+proof,1148,A B C * -
+proof,1150,A C B * - D /
+proof,1151,B B A - 2 / -
+proof,1152,A B / C *
+proof,1153,A 2 / B - 2 B * -
+proof,1157,A B - C - A B - C - 2 / -
+proof,1159,A B * A *
+proof,1161,A B - C -
+proof,1162,A B * 2 * C *
+proof,1163,A A 2 / - B -
+proof,1165,A C * B D * +
+proof,1169,A A B + / 100 *
+proof,1170,A B * C -
+proof,1173,A C * B D * +
+proof,1175,A A 2 / - B +
+proof,1178,B A - C -
+proof,1180,A A B - +
+proof,1181,A B - C - D - E - F -
+proof,1183,A B - 3 B * - 2 /
+proof,1185,A A 3 / - B -
+proof,1186,A 12 * 7 *
+proof,1189,A B * C /
+proof,1190,A 30 * B 30 * + C 30 * + D /
+proof,1192,A C * B C * +
+proof,1197,A B * C -
+proof,1201,A B * 12 *
+proof,1203,A 1 B 100 / - * C 1 D 100 / - * -
+proof,1205,A B * 2 A * B * +
+proof,1210,A B * B * C *
+proof,1211,A C * B D * +
+proof,1212,A B * C /
+proof,1213,A B * C *
+proof,1214,A B + C 12 * + 2 / D +
+proof,1216,A B + A +
+proof,1218,A 1 B 100 / - * 1 C 100 / + *
+proof,1220,B A 1 + /
+proof,1223,A 2 A * +
+proof,1224,A A B * +
+proof,1225,A A 3 / - B +
+proof,1228,A B - C +
+proof,1229,A B * C /
+proof,1231,A 1 B 100 / + *
+proof,1232,A 2 B * +
+proof,1233,A 5 * A 2 * 2 * +
+proof,1234,C A - B /
+proof,1237,A B C * -
+proof,1242,A B * A C * +
+proof,1244,A D * B D * + C D * +
+proof,1245,A B * C * D *
+proof,1246,A 2 A * +
+proof,1248,A B + A B + 2 / -
+proof,1252,A C C B * 100 / - *
+proof,1253,A C * B C * +
+proof,1255,A B * 12 * C /
+proof,1256,A B * B +
+proof,1257,A 2 / B + A 2 / 3 / +
+proof,1261,A B * C B * +
+proof,1262,A B C * -
+proof,1263,A A 2 / + B +
+proof,1267,A 3 / B 3 / + C 3 / +
+proof,1270,A B C * -
+proof,1273,A B * 100 / 1 C 100 / - *
+proof,1275,A C * B /
+proof,1276,A 2 A * +
+proof,1278,A B A * + C -
+proof,1279,A B - C - D *
+proof,1281,A B + 2 A B + * + C +
+proof,1282,A B 1 * * 2 /
+proof,1285,A 2 * B + C +
+proof,1286,C A B + /
+proof,1288,3 A * 1 1 2 / + 3 2 / + *
+proof,1289,A 6 * B *
+proof,1291,C A * C B * +
+proof,1292,A 60 * B - C -
+proof,1295,A B * C *
+proof,1296,A B C * + D +
+proof,1297,A A B * + 2 A * B * +
+proof,1298,C B A / +
+proof,1301,A B * D /
+proof,1305,A B * C D * +
+proof,1306,A B * 2 /
+proof,1308,A 3 / B +
+proof,1309,A 3 B * +
+proof,1310,A B C * + D -
+proof,1311,D B - C -
+proof,1312,B C * A D * -
+proof,1313,A C * B *
+proof,1314,A C * B /
+proof,1316,A B - C - D +
+proof,1319,A B + C + D /
+proof,1321,A B * C - B /
+proof,1325,A D * B + C -
+proof,1327,A C * B D * +
+proof,1331,A B / C -
+proof,1332,A A 1 B 100 / + * +
+proof,1334,A B - C /
+proof,1335,A B D * - C E * -
+proof,1339,A B * C D * +
+proof,1340,A B * C /
+proof,1341,B A 60 * /
+proof,1345,A B + C +
+proof,1347,30 A - B -
+proof,1350,A B + A +
+proof,1352,A B C / *
+proof,1354,A B * C /
+proof,1355,A 12 * B -
+proof,1356,A B - C +
+proof,1357,A B * C *
+proof,1358,A B * A -
+proof,1359,B C + A * D E + -
+proof,1360,A A 3 / - B -
+proof,1364,A 2 * 2 * A 2 * + A +
+proof,1365,A C * B * 100 /
+proof,1368,A B - C - D -
+proof,1369,A B + C - D -
+proof,1371,A B 2 * +
+proof,1373,B A * C /
+proof,1374,C A B - D * -
+proof,1375,A B - C - D 5 * - E +
+proof,1376,A B C * - D - E -
+proof,1377,C A - B -
+proof,1382,A C * B C * -
+proof,1385,A B 12 * +
+proof,1386,A B * 365 B - C * +
+proof,1389,A B * C D * +
+proof,1390,A A 2 / + A A 2 / + 2 / +
+proof,1398,A B + C /
+proof,1399,A B * A -
+proof,1403,A B * C *
+proof,1404,A B * C D * +
+proof,1405,A B 100 * C / -
+proof,1407,A 2 B * + 3 /
+proof,1409,A B 2 / *
+proof,1417,A B - C - D + 2 C * +
+proof,1419,A B C + *
+proof,1420,A B + 2 A * +
+proof,1421,A B - C -
+proof,1422,A B + C -
+proof,1426,A B * 2 A * C * +
+proof,1428,E E A * 100 / - E C * 100 / -
+proof,1429,A C + C B * 100 / -
+proof,1430,D E * F / A C * B / -
+proof,1431,A B 4 * +
+proof,1432,A 1 3 / * 1 2 / *
+proof,1436,A D * B E * + C F * +
+proof,1437,A C B / *
+proof,1439,A B * C *
+proof,1442,A 2 3 + /
+proof,1444,A C 12 * / B C 12 * / -
+proof,1445,A B - C -
+proof,1446,A B * C +
+proof,1447,B 2 / B + B 2 / 1 A 100 / - * +
+proof,1448,A B * A C / B * -
+proof,1449,A B A * + B A * 2 / +
+proof,1450,A B * A B * 4 / -
+proof,1451,A B / D *
+proof,1453,A A * B * C /
+proof,1454,A 3 / 2 *
+proof,1456,A B * A C * +
+proof,1460,D B C * + A -
+proof,1461,A B + C + D 2 * + E +
+proof,1462,A B C * D E * + -
+proof,1464,A B * 7 *
+proof,1469,A B - A 2 / -
+proof,1471,A 1 3 / * 1 2 / *
+proof,1472,A C * B D * +
+proof,1473,A C * 2 * B / 2 /
+proof,1474,A 2 * 2 *
+proof,1476,A B - 2 /
+proof,1477,C A B + -
+proof,1479,A C * B D * + A C * B D * + +
+proof,1480,A B * C B * +
+proof,1483,A 365 * 2 /
+proof,1485,A B + C -
+proof,1486,A B - B C + -
+proof,1487,A A 3 / -
+proof,1488,A B - C + D *
+proof,1492,A B * C D * -
+proof,1494,A 7 2 - /
+proof,1495,A B + C + 3 /
+proof,1496,D B A * - C /
+proof,1497,A B * C * 60 *
+proof,1498,A 60 * B /
+proof,1499,2 A 2 * * B +
+proof,1502,A D * B E * + C E * +
+proof,1505,A B / C *
+proof,1507,A B + C + D +
+proof,1509,A B - C -
+proof,1510,A 2 B * - B -
+proof,1511,A 2 A * +
+proof,1512,A B 1 * - C 1 * -
+proof,1513,C D / A B / -
+proof,1514,A B + C +
+proof,1516,A A B + + A C - +
+proof,1520,A B + 2 B * +
+proof,1523,A A 2 / - A 3 / -
+proof,1524,A C * B D * +
+proof,1526,A B - C -
+proof,1531,A 2 * A 2 / -
+proof,1533,A 4 * A 2 * +
+proof,1535,A B * C /
+proof,1536,A B 2 / +
+proof,1538,A B + A 3 * +
+proof,1539,A B - C -
+proof,1540,A B + C *
+proof,1543,A B C + *
+proof,1549,A B - C -
+proof,1550,A 2 / B + C -
+proof,1556,D A C / * B -
+proof,1557,C A * D B * +
+proof,1558,C D * B * A *
+proof,1559,A B + C - D -
+proof,1560,A 60 * B -
+proof,1562,A B * 60 /
+proof,1567,A B * C *
+proof,1568,A 3 * B * C *
+proof,1572,C A - B -
+proof,1573,A 4 * B 4 * + C 4 * + D 4 * + E 4 * +
+proof,1574,A B + A B + C * 100 / -
+proof,1575,A B * C /
+proof,1577,A D * B C * +
+proof,1578,A 2 * 12 *
+proof,1581,A A 2 / A 3 / + -
+proof,1582,A 8 /
+proof,1586,A 3 / A 3 / 1 3 / * -
+proof,1592,B A * 12 *
+proof,1594,A B - C +
+proof,1595,C A - B -
+proof,1597,A 2 / B -
+proof,1600,C A B * -
+proof,1603,A A 2 / + A 2 / B + +
+proof,1605,B C + D + A -
+proof,1606,A B - C /
+proof,1608,A 1 B 100 / - *
+proof,1609,A B - C -
+proof,1614,A C * B C * +
+proof,1616,A B - C - D - E -
+proof,1618,A 2 * B 4 * +
+proof,1619,A B 2 * +
+proof,1621,A 3 /
+proof,1623,B A * B 12 * +
+proof,1624,A B * C *
+proof,1625,A 2 A * B - +
+proof,1629,A 1 B 100 / + *
+proof,1631,A 1 B 100 / - *
+proof,1632,A B / C D / +
+proof,1633,A B - C - D -
+proof,1634,A B + 4 1 - +
+proof,1639,A C * A B - /
+proof,1641,B C * A /
+proof,1642,A B / C D / +
+proof,1643,C 1 A 100 / - * 1 B 100 / - *
+proof,1648,A B C * - D E * -
+proof,1649,A C + E + B - D -
+proof,1650,A B 60 / *
+proof,1651,A B C * -
+proof,1652,A B * E * C D * F * +
+proof,1653,A 12 * B /
+proof,1654,A 2 A * + 2 A * B + +
+proof,1660,A B * C /
+proof,1663,A 12 * 7 * B 7 * +
+proof,1664,A B / C *
+proof,1665,B A 2 / /
+proof,1666,2 B * A +
+proof,1669,C A B * / 100 *
+proof,1670,A B + C +
+proof,1672,A 2 * B *
+proof,1674,A B - C -
+proof,1675,B A + C +
+proof,1677,E D / E B / -
+proof,1679,A B + 2 B * + A B + 2 B * + 2 / +
+proof,1683,B A C * /
+proof,1684,A B * 2 /
+proof,1685,A 1 1 4 / - *
+proof,1688,A B * C D * +
+proof,1690,A B + B 2 / + C -
+proof,1691,A B / 2 /
+proof,1692,B C * A 60 * /
+proof,1694,A D * B D * + C D * +
+proof,1695,A B C + * 2 /
+proof,1697,A B * C * D /
+proof,1702,B A - 2 /
+proof,1703,B A / C /
+proof,1705,A C / A B / -
+proof,1710,A 2 * B -
+proof,1711,A 2 A * +
+proof,1712,A B + C + D *
+proof,1713,A B + C + D *
+proof,1714,A B C * - D E * +
+proof,1715,B A A 2 / + - C -
+proof,1716,A C * A B - C * +
+proof,1719,A 1 1 2 / - * 1 1 4 / - *
+proof,1720,D A A B + 2 A B + * C - + + -
+proof,1721,2 A B + * A -
+proof,1722,C A - B -
+proof,1723,A B *
+proof,1726,A B - C /
+proof,1727,A C A B + - +
+proof,1730,A B * C D * +
+proof,1732,A B - C /
+proof,1734,A B - D * C D + / B -
+proof,1739,A 12 * B -
+proof,1741,D B C * + A +
+proof,1742,A 2 / 2 / 2 /
+proof,1743,A C B / *
+proof,1745,A B * C / 2 *
+proof,1746,A 1 3 + / 3 *
+proof,1750,A B + C 2 * +
+proof,1751,A B * C * D *
+proof,1754,A B * C *
+proof,1755,C 1 A 100 / + * 1 A 100 / + *
+proof,1756,C B A B + / * C A A B + / * -
+proof,1760,A 1 B 100 / + *
+proof,1761,A A 3 / -
+proof,1765,A D - B + D - C + D -
+proof,1767,A B * C + D + E /
+proof,1768,A B * 2 /
+proof,1769,A B * C -
+proof,1770,A B / A C / +
+proof,1772,A B 2 * +
+proof,1773,A B + C + 2 /
+proof,1776,A B C * -
+proof,1779,A B + C -
+proof,1781,A A 3 / B - +
+proof,1784,A B + C + D -
+proof,1785,A 2 A * +
+proof,1786,C A - B /
+proof,1787,B 2 * A +
+proof,1790,A B * C B * +
+proof,1792,C A - B -
+proof,1795,A B - C +
+proof,1797,A B + C + D + 4 /
+proof,1798,A B A - 2 * +
+proof,1799,A A 2 * + A A 2 * + 2 / - A -
+proof,1800,A A 3 / - A 5 / -
+proof,1801,A 4 *
+proof,1803,A 3 / 1 * 4 /
+proof,1809,A D * B D * + C D * +
+proof,1810,2 A * B +
+proof,1813,A B * D * C D * +
+proof,1815,A C - B /
+proof,1816,A B A * 100 / +
+proof,1817,A B + A B + 2 / -
+proof,1820,A B * C B * -
+proof,1821,A B - C /
+proof,1823,A B * 2 *
+proof,1824,A B + C * D - C /
+proof,1826,D 60 * A - B - C -
+proof,1827,C 1 D A / - D B / + *
+proof,1828,A B * C /
+proof,1830,A 1 1 3 / - 1 4 / - *
+proof,1832,A B 100 / * 1 C 100 / - *
+proof,1833,C A * A B + /
+proof,1835,A B / C *
+proof,1837,A B + C - 2 A * -
+proof,1843,A 2 A * + 4 A * + B -
+proof,1846,B 1 A 100 / - *
+proof,1848,C A - B * 7 *
+proof,1850,A C * B D * +
+proof,1852,A 2 / 2 / 5 /
+proof,1855,C A B * /
+proof,1856,A B - A B - 2 / -
+proof,1862,A B + C + D + E /
+proof,1863,C A B * /
+proof,1864,A B + C -
+proof,1865,A B * C -
+proof,1866,A B * C * 1 D 100 / - *
+proof,1868,A B * C * D +
+proof,1875,A B 24 * /
+proof,1878,A C * B *
+proof,1879,A C + B D + /
+proof,1880,A B - C -
+proof,1882,A 2 * A +
+proof,1883,A 3 B * +
+proof,1884,A B + 5 /
+proof,1885,A B C * -
+proof,1886,A B - C - D - E +
+proof,1888,A B * 2 /
+proof,1892,A B - C - D -
+proof,1893,A B - 5 /
+proof,1895,A B C + *
+proof,1896,C A - D + B +
+proof,1899,A 7 * B 7 * +
+proof,1901,B A C * /
+proof,1902,C A B + B 2 / + /
+proof,1903,A A 2 / + 2 A A 2 / + * +
+proof,1904,A 1 B 100 / - * C - A / 100 *
+proof,1905,A B * A C + D * +
+proof,1907,A D * B D * - C D * +
+proof,1908,A B * C *
+proof,1909,A B + E * C D + /
+proof,1912,A 1 1 2 / - 1 4 / - *
+proof,1913,A 1 B 100 / - *
+proof,1914,A B + C + 2 /
+proof,1915,B A 2 * /
+proof,1916,A D B / * C *
+proof,1917,A B - C -
+proof,1918,A B - A +
+proof,1919,C A - B -
+proof,1920,A B / C -
+proof,1922,A A B * 100 / + C +
+proof,1923,A B - C -
+proof,1925,A B 2 / A - *
+proof,1926,A B * A 2 / C * +
+proof,1927,A B + C + D + E + F +
+proof,1928,A 2 * A +
+proof,1930,A A 4 / - A A 4 / - 2 / -
+proof,1931,A C * B D * +
+proof,1932,A B * C *
+proof,1934,A B C * *
+proof,1935,A B * A B * 2 / - B -
+proof,1937,D E * A B + C + -
+proof,1938,A B * A B * 2 / - A B * A B * 2 / - 3 / -
+proof,1939,A B C * +
+proof,1940,A B B C + / * A C B C + / * -
+proof,1941,A B + A 2 / +
+proof,1942,A 3 / B *
+proof,1945,A B * C *
+proof,1953,A B * C D * -
+proof,1958,A 3 -
+proof,1961,A B * C D * + E B * - F D * -
+proof,1965,A B - A 2 / B 2 / - -
+proof,1966,A B C + *
+proof,1970,A 2 / 2 / B -
+proof,1973,A B A * +
+proof,1977,D F - E - C /
+proof,1978,B 2 / A 2 / -
+proof,1979,A B + C + 3 /
+proof,1982,A B - C - D F E / * +
+proof,1985,A A 3 / -
+proof,1986,A B * C -
+proof,1987,A 2 * B 100 / A * 2 * +
+proof,1989,A B + B +
+proof,1991,A B * C *
+proof,1992,C A - B -
+proof,1994,A C * B D * + E +
+proof,1995,A C - B /
+proof,1997,A A B - +
+proof,1999,A B * 100 / 1 C 100 / - *
+proof,2000,2 A B + C + *
+proof,2006,C A - B /
+proof,2007,A 2 * B 2 / +
+proof,2008,A B + C + D - 2 D * -
+proof,2009,A B + C 7 * +
+proof,2013,A A 7 / A A 7 / - 2 / + - B -
+proof,2014,C D * 1 A 100 / - *
+proof,2015,A B + C + D + E /
+proof,2016,A A B + / C *
+proof,2018,A C D * -
+proof,2020,A B + C + 3 /
+proof,2021,A B C * *
+proof,2022,A B + C + D + E + D E + +
+proof,2023,B A 2 / /
+proof,2025,A A B + + A B + C - +
+proof,2027,A B C * + D E * -
+proof,2029,A 4 / 2 *
+proof,2030,A B + C /
+proof,2031,A B * C /
+proof,2032,D A B + C - -
+proof,2034,A B + C + D /
+proof,2035,A 1 B 100 / - *
+proof,2037,C A B - C - D / -
+proof,2038,A C * 12 * B +
+proof,2041,D A - B - C -
+proof,2043,A B 2 * -
+proof,2044,A B * 60 * C *
+proof,2045,A B C * - D -
+proof,2046,A B A * + B A * A + C - +
+proof,2055,A B - C -
+proof,2059,A B - A B - 2 / - C +
+proof,2061,A B D * - C /
+proof,2062,A 2 / B * A 2 / C * +
+proof,2063,2 A * B * C A * +
+proof,2065,C A B + -
+proof,2066,A B * C D * + E -
+proof,2071,A C * B D * +
+proof,2075,A B * C D * + E /
+proof,2076,A 2 * B 2 * +
+proof,2081,B 3 + C 2 / +
+proof,2082,A B * C D * + E +
+proof,2083,A 2 * 3 / B /
+proof,2085,A B C + *
+proof,2088,A C * B D * +
+proof,2090,A B * C - A /
+proof,2094,A B * C -
+proof,2095,A 2 /
+proof,2097,A B C * -
+proof,2100,A 2 * B *
+proof,2102,A 2 B * +
+proof,2103,A C * B D * +
+proof,2104,A 6 * 1 B 100 / - *
+proof,2105,A B * C /
+proof,2107,A B 7 * /
+proof,2109,A B C * /
+proof,2111,A B + C + D - E - 2 E * -
+proof,2112,A 2 * 12 *
+proof,2114,A B - 3 B * - C -
+proof,2116,A B * C *
+proof,2117,A B - A B - 5 / - A B - A B - 5 / - 3 / -
+proof,2118,A B * C +
+proof,2119,A B + C + D + E + F +
+proof,2120,A A B * + A B * C * +
+proof,2121,A B 4 / + 1 1 3 / - *
+proof,2122,A 2 B * - 2 C * -
+proof,2123,A B + C + D * 60 /
+proof,2124,A C A / * B C A / * +
+proof,2125,A B + A B + C * +
+proof,2126,A A 4 / -
+proof,2128,A 2 A * + 2 A * B - +
+proof,2129,A B * 7 * A B * C - 7 * +
+proof,2130,B A / C *
+proof,2137,A B - C - D +
+proof,2138,A B - C -
+proof,2141,A B * C -
+proof,2142,A 60 * B - C - D - E -
+proof,2144,A B + C + D E - /
+proof,2146,A B - A B - C * 100 / - A B - A B - C * 100 / - D * 100 / -
+proof,2147,A 2 A * + A 2 / +
+proof,2149,A B + C + 3 / A -
+proof,2151,A 1 B 100 / - *
+proof,2153,B A - C D * - E F - F G * 100 / - -
+proof,2155,A 7 * C * B 7 * C * -
+proof,2157,A B + C /
+point,2130,B A / C *
+point,890,D A B + C + -
+point,368,B 10 - A 2 - -
+point,679,A 2 A * + A 2 A * + B - +
+point,73,A 2 / B -
+point,1407,A 2 B * + 3 /
+point,1335,A B D * - C E * -
+point,1560,A 60 * B -
+point,1768,A B * 2 /
+point,518,A A 4 / - A A 4 / - 5 / -
+point,393,A B B 3 / + *
+point,602,A C - B /
+point,1879,A C + B D + /
+point,1291,C A * C B * +
+point,212,A A 3 / - A 3 / 2 / -
+point,903,A C B * -
+point,2125,A B + A B + C * +
+point,1683,B A C * /
+point,47,A B + C + D *
+point,1217,A B + C + 7 *
+point,63,A B * C *
+point,310,A B D C / * /
+point,2015,A B + C + D + E /
+point,643,A B * C +
+point,982,A B - C *
+point,1935,A B * A B * 2 / - B -
+point,774,A 1 B 100 / - *
+point,1431,A B 4 * +
+point,1795,A B - C +
+point,1767,A 12 * C + D + E /
+point,1494,A 7 2 - /
+point,930,A B + C - D + E -
+point,1541,B 4 - 2 /
+point,285,A B C - /
+point,116,A B 100 / A * -
+point,25,A 2 A * + 2 A * B - +
+point,301,A 2 * A +
+point,1514,A B + C +
+point,1253,A C * B C * +
+point,1277,A D * B E * + C F * +
+point,791,A B - 2 B * -
+point,1912,A 1 1 2 / - 1 4 / - *
+point,820,A B 4 / *
+point,1244,A D * B D * + C D * +
+point,1419,A B C + *
+point,383,A B * 1 2 / * C * 7 *
+point,1862,A B + C + D + E /
+point,1281,A B + 2 A B + * + C +
+point,1077,A B + C + D -
+point,1331,A B / C -
+point,2088,A C * B D * +
+point,1798,A B A - 2 * +
+point,1776,A B C * -
+point,1755,C 1 A 100 / + * 1 A 100 / + *
+point,1846,B 1 A 100 / - *
+point,1432,A 1 3 / * 1 2 / *
+point,199,A B * C - D *
+point,35,A C * B *
+point,2046,A B A * + B A * A + C - +
+point,34,A B * C * D *
+point,2155,A 7 * C * B 7 * C * -
+point,553,A B + C + 7 D * - 7 E * - 7 F * -
+point,1885,A B C * -
+point,618,A 2 * A +
+point,4,A B 1 - * C -
+point,1510,A 2 B * - B -
+point,2029,A 4 / 2 *
+point,607,A B * C D * +
+point,1451,A B / D *
+point,616,A 60 * B C + /
+point,1536,A B 2 / +
+point,746,A 2 / B / A 2 / C / +
+point,1430,D E * F / A C * B / -
+point,738,A B * D E * + F +
+point,504,C 1 A 100 / + * 1 B 100 / - *
+point,330,A B C * +
+point,1389,A B * C D * +
+point,1019,A B - C -
+point,1597,A 2 / B -
+point,1036,A A 2 / +
+point,1918,A B - A +
+point,550,A A B * +
+point,1248,A B + A B + 2 / -
+point,1624,A B * C *
+point,749,A B * 7 *
+point,990,3600 A /
+point,1985,A A 3 / -
+point,1909,A B + E * C D + /
+point,673,A 2 / B -
+point,1998,A B * 7 * C *
+point,783,A B + C + A B + C + D / +
+point,2147,A 2 A * + A 2 / +
+point,488,B A 5 * +
+point,1914,A B + C + 2 /
+point,1678,A 4 / B 4 / + C 4 / + D 4 / +
+point,1833,C A * A B + /
+point,2104,A 6 * 1 B 100 / - *
+point,1330,D A / B * C /
+point,787,A B A * +
+point,1524,A C * B D * +
+point,74,A C - B *
+point,1654,A 2 A * + 2 A * B + +
+point,104,A A 2 * +
+point,1799,A A 2 * + A A 2 * + 2 / - A -
+point,657,B B A / -
+point,501,A C * B C * +
+point,1256,A B * B +
+point,1216,A B + A +
+point,1071,A B - C - 2 /
+point,615,A B 100 / A * - C 100 / A * -
+point,62,A 2 * A -
+point,1359,B C + A * D E + -
+point,1325,A D * B + C -
+point,238,A B C * - A B C * - 2 / -
+point,650,D 3 B * - C /
+point,882,A A B - +
+point,897,A 2 A * + B + 2 B * + A 2 / +
+point,1205,A B * 2 A * B * +
+point,830,A B + C /
+point,337,C A B * -
+point,1938,A B * A B * 2 / - A B * A B * 2 / - 3 / -
+point,2101,A B - 2 / 1 1 5 / - *
+point,272,C 1 A 100 / - * 1 B 100 / - *
+point,1185,A A 3 / - B -
+point,1674,A B - C -
+point,1567,A B * C *
+point,850,A B C * *
+point,771,A A 2 * + B +
+point,511,A B * 7 *
+point,1447,B 2 / B + B 2 / 1 A 100 / - * +
+point,1721,2 A B + * A -
+point,2116,A B * C *
+point,1311,D B - C -
+point,1334,A B - C /
+point,2035,A 1 B 100 / - *
+point,688,A C B / *
+point,563,A B * C /
+point,858,A 2 A * +
+point,1496,D B A * - C /
+point,1803,A 3 / 1 * 4 /
+point,171,A C * B D * +
+point,599,A A B + + 2 A B + * +
+point,359,A B - C /
+point,1557,C A * D B * +
+point,899,A C - B /
+point,461,A B - C 7 * -
+point,84,A B - C - A 2 / -
+point,1358,A B * A -
+point,912,A B 2 / C * +
+point,1513,C D / A B / -
+point,223,A 2 * 28 +
+point,134,A B + C -
+point,966,A B * C D * + E /
+point,277,A B C 2 C * + * *
+point,1152,A B / C *
+point,165,A A + B +
+point,900,A B * A 2 * C B - * +
+point,1474,A 2 * 2 *
+point,492,A 4 1 + /
+point,946,A B / C *
+point,998,A B - C -
+point,1852,A 2 / 2 / 5 /
+point,213,A 2 * B *
+point,684,A B - C - D -
+point,373,A 2 / B 2 / +
+point,178,E A B + C + D + * F -
+point,147,A B - C /
+point,1148,A B C * -
+point,119,A B - C -
+point,36,A B * C + A B * C + 2 / - D +
+point,1420,A B + 2 A * +
+point,1495,A B + C + 3 /
+point,1492,A B * C D * -
+point,1853,A B C * + D A B C * + 1 B + / - 1 B + * + A B C * + -
+point,1368,A B - C - D -
+point,1101,A 3 / A B + 3 / + A C - 3 / +
+point,1385,A B 12 * +
+point,1053,A C * F - I - G C * +
+point,751,A A 2 / +
+point,2109,A B C * /
+point,2118,A B * C +
+point,1574,A B + A B + C * 100 / -
+point,2078,A 3 * B 4 * + C 6 * +
+point,555,C B A - *
+point,218,40 B - A -
+point,885,A B * C *
+point,755,A 2 60 * 60 * B / *
+point,269,A C * B /
+point,290,A B * C *
+point,999,A B * C -
+point,2030,A B + C /
+point,390,A B * C * 100 /
+point,1535,A B * C /
+point,766,2 A B + *
+point,434,A B 2 * +
+point,644,A B * A *
+point,919,A B * C D * +
+point,1367,A A 3 / - B 100 / A * -
+point,687,A B - 4 /
+point,815,A 4 / B /
+point,651,A 5 * B 2 * +
+point,690,A B - C - D + E +
+point,126,A 2 * 2 +
+point,665,A D * B - C 100 / A * D * -
+point,1692,B C * A 60 * /
+point,2018,A C D * -
+point,1340,A B * C /
+point,573,D E F * -
+point,1982,A B - C - D F E / * +
+point,1428,E E A * 100 / - E C * 100 / -
+point,2120,A A B * + A B * C * +
+point,2009,A B + C 7 * +
+point,1081,A 2 * B *
+point,1538,A B + A 3 * +
+point,124,B 1 A 100 / - * C /
+point,795,A B 2 / *
+point,1592,B A * 12 *
+point,1007,A C B / -
+point,32,A C * B C * -
+point,1246,A 2 A * +
+point,444,A C D / * B /
+point,1703,B A / C /
+point,1233,A 5 * A 2 * 2 * +
+point,195,D A B + C + -
+point,1201,A B * 12 *
+point,41,A B * C D * + E F * +
+point,1810,2 A * B +
+point,1995,A C - B /
+point,1677,E D / E B / -
+point,1263,A A 2 / + B +
+point,1286,C A B + /
+point,1943,4 A * 2 * B *
+point,39,A B * C * D -
+point,1850,A C * B D * +
+point,569,A 12 * B /
+point,1746,A 1 3 + / 3 *
+point,525,A B - B C + - D -
+point,1301,A B * C D * /
+point,2032,D A B + C - -
+point,1734,A B - D * C D + / B -
+point,1608,A 1 B 100 / - *
+point,1170,A B * C -
+point,388,A B * C -
+point,816,A 4 / B -
+point,414,A 1 4 / * 1 2 / *
+point,1450,A B * A B * 4 / -
+point,1197,A B * C -
+point,2093,A E + B - C + D -
+point,249,A B / 7 *
+point,1464,A B * 7 *
+point,407,A B + C -
+point,526,B A 4 / -
+point,1715,B A A 2 / + - C -
+point,2119,A B + C + D + E + F +
+point,1289,A 6 * B *
+point,1054,A B + B 2 / +
+point,1044,A B + C +
+point,1278,A B A * + C -
+point,1949,A B + 2 A B + * +
+point,376,A B - C -
+point,1039,A A 2 * + B A 2 * * +
+point,120,3 2 * 5 4 * + 4 0 * + 1 8 * +
+point,1922,A A B * 100 / + C +
+point,980,A B * 12 /
+point,453,A 7 * B 7 * +
+point,143,A B + C +
+point,661,A 2 A * +
+point,1190,A 30 * B 30 * + C 30 * + D /
+point,831,C A B + B 2 / + *
+point,2019,A 4 * A +
+point,1245,A B * C * D *
+point,266,C A + B +
+point,645,A C * B D * +
+point,1526,A B - C -
+point,1377,C A - B -
+point,2103,A C * B D * +
+point,1119,A 2 A * + B + C +
+point,227,A B 2 * C + *
+point,932,A B - C -
+point,928,A B * C 2 B * * +
+point,242,A B + C -
+point,1754,A B * C *
+point,1932,A B * C *
+point,1006,A 1 B 100 / - * C -
+point,1312,B C * A D * -
+point,184,A A B + + A A B + + C - +
+point,1691,A B / 2 /
+point,886,A B - C - B C + 2 / +
+point,853,A 12 * C * B 12 * /
+point,172,A 2 * B 4 * +
+point,1041,A B + 3 A * +
+point,71,A A 2 * + A 4 * + A 8 * + A 16 * +
+point,1103,A A B + + C -
+point,1903,A A 2 / + 2 A A 2 / + * +
+point,451,A B C - -
+point,306,A B * C *
+point,161,A 2 * 0 + 50 +
+point,1997,A A B - +
+point,614,A 3 A * + 2 A * + 7 *
+point,122,A B + B +
+point,357,A B + C D + -
+point,1063,A B + C + D + E -
+point,1445,A B - C -
+point,2,A B + 2 B * +
+point,598,A B * 2 *
+point,1520,A B + 2 B * +
+point,1540,A B + C *
+point,1801,A 4 *
+point,629,A A B + + A C + +
+point,910,A B * C D * -
+point,1643,C 1 A 100 / - * 1 B 100 / - *
+point,709,A 2 * B -
+point,476,A A B + + A B + C + + A B + C + D - + E -
+point,2151,A 1 B 100 / - *
+point,841,A 1 2 3 / - *
+point,8,A B - C -
+point,1146,A 2 A * +
+point,276,A C * B /
+point,135,A 2 / A 6 / -
+point,1827,C 1 D A / - D B / + *
+point,88,A B 30 * -
+point,1649,A C + E + B - D -
+point,2111,A B + C + D - E - 2 E * -
+point,457,A B - 2 B * - 4 B * - C -
+point,1004,A 2 B * + B 2 / +
+point,264,A C * A B - D * +
+point,145,A C * B +
+point,230,A B 25 / * 1 1 4 / - *
+point,907,E A B C * + D + /
+point,1928,A 2 * A +
+point,1352,A B C / *
+point,1061,A A B + + A B + C - +
+point,1765,A D - B + D - C + D -
+point,2034,A B + C + D /
+point,666,A B C * + D * E *
+point,1105,A 3 * B * 60 /
+point,416,A 2 A * + B +
+point,1182,2 B 2 + *
+point,311,A B C + *
+point,114,A A 2 / +
+point,493,A B * 2 *
+point,974,A 1 B 100 / + * 1 C 100 / + *
+point,1551,A C * B /
+point,1913,A 1 B 100 / - *
+point,862,A C * B D * +
+point,430,A 4 /
+point,1070,A B - A 2 / - A 4 / -
+point,1623,B A * B 12 * +
+point,108,D A B * C * - C /
+point,1055,G A - B - C F * + D H * + E G * +
+point,1242,A B * A C * +
+point,1854,A B 60 * 2 / -
+point,507,A D B * - E C * -
+point,2008,A B + C + D - 2 D * -
+point,993,C A B * -
+point,721,A C - B +
+point,1461,A B + C + D 2 * + E +
+point,1373,B A * C /
+point,1114,A B * A C * 2 / B * + D +
+point,282,A B - C -
+point,305,C B / A *
+point,1211,A C * B D * +
+point,1462,A B C * D E * + -
+point,1048,A 2 A * + A 2 A * + + B 100 / A 2 A * + A 2 A * + + * +
+point,317,A C * B C * +
+point,1212,A B * C /
+point,1598,A D * B D * + C D * + A + B + C +
+point,1374,C A B - D * -
+point,2128,A 2 A * + 2 A * B - +
+point,356,A B - C -
+point,1339,A B * C D * +
+point,959,A B * C D * +
+point,1047,A B * C +
+point,1439,A B * C *
+point,2085,A B C + *
+point,1760,A 1 B 100 / + *
+point,889,C A B * - 2 /
+point,986,A B - 2 B * - B 2 B * + -
+point,1626,A 10 * B 10 * -
+point,1262,A B C * -
+point,541,A B - A B - 2 / - C -
+point,917,A B - C -
+point,1568,A 3 * B * C *
+point,2102,A 2 B * +
+point,812,A B * A C * +
+point,27,A 3 3 * 3 * /
+point,701,A 2 * 7 *
+point,1108,A B C * -
+point,1586,A 3 / A 3 / 1 3 / * -
+point,324,A C * B D * + 100 /
+point,2129,A B * 7 * A B * C - 7 * +
+point,500,A B A - -
+point,1958,A 3 -
+point,969,A B - A B - 2 / +
+point,188,A B * 2 / 1 1 3 / - *
+point,1319,A B + C + D /
+point,804,C A B * /
+point,1641,B C * A /
+point,166,B A 4 * +
+point,57,A A B - +
+point,1970,A 2 / 2 / B -
+point,670,A B * 24 * C /
+point,572,A A B / +
+point,1695,A B C + * 2 /
+point,1165,A C * B D * +
+point,170,A B 100 / A * + C 1 D 100 / - * +
+point,1252,A C C B * 100 / - *
+point,1347,30 A - B -
+point,1369,A B + C - D -
+point,922,A B - C -
+point,1298,C B A / +
+point,759,A A 2 / + 3 A A 2 / + * +
+point,1880,A B - C -
+point,702,A B * C * 7 *
+point,894,A B - A B - 4 / -
+point,125,A 3 *
+point,1660,A B * C /
+point,808,A B * C *
+point,987,A B + C +
+point,380,A 4 A * + B +
+point,800,A B 3 / *
+point,1744,C B + A -
+point,1109,A B + C -
+point,1959,B A 60 * /
+point,105,A B + C + 3 /
+point,2061,A B D * - C /
+point,1390,A A 2 / + A A 2 / + 2 / +
+point,191,A B + C +
+point,1917,A B - C -
+point,2146,A B - A B - C * 100 / - A B - A B - C * 100 / - D * 100 / -
+point,1743,A C B / *
+point,1416,A A 2 / +
+point,1192,A C * B C * +
+point,1229,A B * C /
+point,127,A D *
+point,1231,A 1 B 100 / + *
+point,530,B 1 A 100 / - *
+point,1979,A B + C + 3 /
+point,508,2 A B - *
+point,1837,A B + C - 2 A * -
+point,933,A B * 5 1 + /
+point,1709,C B + 4 -
+point,1415,A A + F + F + D + D + D +
+point,1486,A B - B C + -
+point,859,2 A B - *
+point,1785,A 2 A * +
+point,561,A B + C -
+point,866,A B * C *
+point,1306,A B * 2 /
+point,442,A D * B E * + C F * +
+point,280,A 12 * B 12 * -
+point,750,A B * C *
+point,1787,B 2 * A +
+point,1013,A 2 A * + A 2 A * + 2 / B + -
+point,418,A B - C -
+point,1893,A B - 5 /
+point,1815,A C - B /
+point,1855,C A B * /
+point,1634,A B + 4 1 - +
+point,1797,A B + C + D + 4 /
+point,197,A C * B *
+point,881,A 2 / B -
+point,2097,A B C * -
+point,840,A B - 2 /
+point,1189,A B * C /
+point,1531,A 2 * A 2 / -
+point,1012,A E * B F * + C G * + D H * +
+point,1226,A 7 * B 7 * + C D * + E 7 D - * +
+point,101,E A C * B * D / *
+point,849,A B - 2 B * -
+point,2144,A B + C + D E - /
+point,1714,A B C * - D E * +
+point,109,A B * C D * +
+point,653,A 2 * 7 * 60 /
+point,1788,A B - A B - 2 / -
+point,302,C A - B +
+point,1618,A 2 * B 4 * +
+point,240,A C * 2 * 60 /
+point,585,A 1 B 100 / - *
+point,1756,C B A B + / * C A A B + / * -
+point,1043,C B A - *
+point,1863,C A B * /
+point,1371,A B 2 * +
+point,2023,B A 2 / /
+point,1375,A B - C - D 5 * - E +
+point,140,B A - C -
+point,61,A 12 * A 12 * 2 / +
+point,637,A 2 * 2 * 2 * 2 *
+point,2090,A B * C - A /
+point,128,A B * C - D -
+point,1509,A B - C -
+point,164,A 150 * 100 / B 150 * 100 / +
+point,2142,A 60 * B - C - D - E -
+point,201,A 1 1 2 / - 1 3 / - *
+point,1143,A 2 * B *
+point,1672,A 2 * B *
+point,1888,A B * 2 /
+point,211,B A 2 / /
+point,2157,A B + C /
+point,1309,A 3 B * +
+point,479,A 2 * B *
+point,1741,D B C * + A +
+point,1327,A C * B D * +
+point,2107,A B 7 * /
+point,1665,B A 2 / /
+point,819,A B C * - D E * -
+point,1907,A D * B D * - C D * +
+point,947,A B C + /
+point,257,A B + A 2 * +
+point,1161,A B - C -
+point,334,A A 3 / - A A 3 / - 4 / -
+point,2124,A C A / * B C A / * +
+point,1178,B A - C -
+point,58,C A A 2 / B + + -
+point,1094,A B * C D * +
+point,1516,A A B + + A C - +
+point,1169,A A B + / 100 *
+point,1056,A B * 2 /
+point,117,A B + A +
+point,28,A B 1 C 100 / - * -
+point,425,2 A * 1 1 2 / - 1 + *
+point,1042,A B 2 * *
+point,1151,B B A - 2 / -
+point,349,A B - A B - 3 / -
+point,496,A B + C -
+point,594,A A 2 * + 4 A * 2 * B - + C +
+point,1258,C A - A 2 / - A 2 / B + -
+point,102,A B / 60 * C -
+point,1905,A B * A C + D * +
+point,1479,A C * B D * + A C * B D * + +
+point,680,A B * 7 *
+point,1126,A A B - +
+point,880,C A - A B + -
+point,97,A 2 B A B - 2 / - * -
+point,1025,C A - B -
+point,571,D A * C * B /
+point,322,A 0 C - * B +
+point,970,A B * C +
+point,1784,A B + C + D -
+point,1835,A B C / /
+point,270,A 2 / 2 /
+point,1712,A B + C + D *
+point,206,A B * C - D /
+point,872,A 2 / B -
+point,1354,A B * C /
+point,1045,A A 2 / +
+point,1400,B 50 A 2 - * 2 / +
+point,2105,A B * C /
+point,1896,C A - D + B +
+point,1875,A B 24 * /
+point,1034,A C - B + D -
+point,1127,A C * B D * +
+point,2016,A A B + / C *
+point,918,A B * C *
+point,704,A B * C *
+point,1633,A B - C - D -
+point,1083,A B + C +
+point,2126,A A 4 / -
+point,247,A C B - * B /
+point,431,A 2 A * +
+point,934,A A B - +
+point,2021,A B C * *
+point,246,A 60 * 2 * B +
+point,1062,A B + C +
+point,1069,A B 2 / /
+point,1255,A B * 12 * C /
+point,1594,A B - C +
+point,2150,A B C + * 7 *
+point,1813,A B * D * C D * +
+point,983,A B * C D * -
+point,1059,A 2 / B *
+point,1559,A B + C - D -
+point,1175,A A 2 / - B +
+point,667,A B + C + 3 /
+point,1247,A A 2 / + A 3 / +
+point,6,A 2 / B *
+point,1279,A B - C - D *
+point,1670,A B + C +
+point,1916,A D B / * C *
+point,2000,2 A B + C + *
+point,1398,A B + C /
+point,962,A B * C * D E * -
+point,1595,C A - B -
+point,1887,A B + C * 2 / D -
+point,576,A C * B *
+point,94,A B * C *
+point,1865,A B * C -
+point,273,A B * C - D - E -
+point,619,A B - C -
+point,1072,A 1 B 100 / - *
+point,1978,B 2 / A 2 / -
+point,1992,C A - B -
+point,424,A B * C *
+point,1505,A B / C *
+point,332,B A C * /
+point,474,A B * C D + *
+point,1591,A 12 * C D + 6 + -
+point,678,A B * C * D E * F * /
+point,1498,A 60 * B /
+point,281,A 2 / 3 /
+point,621,A B * C 3 * D 2 * + E / *
+point,817,A 3 /
+point,940,A 4 /
+point,521,A B - C /
+point,237,A C * B C D + * +
+point,741,A C * B D * +
+point,2114,A B - 3 B * - C -
+point,67,A B + C - D -
+point,1163,A A 2 / - B -
+point,574,A A 4 / - B + B 3 / -
+point,978,A B + C + 2 *
+point,861,A 2 A * + A 2 / +
+point,740,A B - C -
+point,1449,A B A * + B A * 2 / +
+point,2044,A B * 60 * C *
+point,362,A B * C D * -
+point,2006,C A - B /
+point,1033,A B * C 20 * -
+point,1214,A B + C 12 * + 2 / D +
+point,369,A 2 * A 2 * + A 2 * - B 2 * +
+point,2031,A B * C /
+point,535,A 2 * 2 / B 2 * 2 / +
+point,1987,A 2 * B 100 / A * 2 * +
+point,832,C A - B -
+point,609,A 1 B 100 / + *
+point,1480,A B * C B * +
+point,2112,A 2 * 12 *
+point,12,A B - 2 B * -
+point,1828,A B * C /
+point,342,A B * C 100 * -
+point,1966,A B C + *
+point,1587,A B / C *
+point,2003,E 60 * A - B - C - 3 D * -
+point,1124,A 2 * 2 * B /
+point,1391,A B * 2 * C *
+point,468,A B - C -
+point,1487,A A 3 / -
+point,2014,C D * 1 A 100 / - *
+point,2153,B A - C D * - E F - F G * 100 / - -
+point,37,E A B + C + D + -
+point,729,A 2 / B -
+point,1038,A 12 * B * C -
+point,1773,A B + C + 2 /
+point,1422,A B + C * 1 -
+point,656,A B * C * 7 *
+point,1179,A A B + + 2 A B + * +
+point,1684,A B * 2 /
+point,19,A B + C *
+point,1821,A B - C /
+point,1609,A B - C -
+point,1994,A C * B D * + E +
+point,1228,A B - C +
+point,1357,A B * C *
+point,902,A B + C + D +
+point,2095,A 2 /
+point,323,A 6 * A B - + C +
+point,1685,A 1 1 4 / - *
+point,1830,A 1 1 3 / - 1 4 / - *
+point,1977,D F - E - C /
+point,1781,A A 3 / B - +
+point,968,A B - C - D -
+point,64,A 100 - C /
+point,744,A E * B + 10 + D +
+point,1533,A 4 * A 2 * +
+point,1820,A B * C B * -
+point,883,D A * E B * + F C * +
+point,1238,A 5 * B 2 * +
+point,2002,A A 1 B 100 / + * 2 A * + A 2 / + +
+point,1824,A B + C * D - C /
+point,1786,C A - B /
+point,1295,A B * C *
+point,1030,A B * C * 2 / 1 1 2 / - * 3 *
+point,1350,A B + A +
+point,130,A 5 * B 2 * +
+point,625,A B * C / D E * F / + G +
+point,1965,A B - A 2 / B 2 / - -
+point,600,A B * C *
+point,1517,A B * 25 / 2 B * + A +
+point,1379,A 2 A * C * +
+point,1582,A 8 /
+point,867,A C * B +
+point,1406,A 3 * 7 *
+point,216,A B * C - C 2 * -
+point,699,A 2 * B 1 * + B -
+point,1926,A B * A 2 / C * +
+point,107,A A 2 / + A 4 / + A 8 / +
+point,544,A B * C -
+point,347,B 3 / A /
+point,1213,A B * C *
+point,1133,A B + A +
+point,404,A B + C + D + E + 5 /
+point,1722,C A - B -
+point,2076,A 2 * B 2 * +
+point,546,A 2 A * + 2 A * +
+point,515,A B - C - D -
+point,1769,A B * C -
+point,1453,A A * B * C /
+point,706,A B * C /
+point,411,A B - C + D -
+point,259,A B - C - D - E /
+point,542,A 3 * 12 * B +
+point,472,A 2 / 1 4 / *
+point,799,A B - B C + -
+point,1817,A B + A B + 2 / -
+point,365,A 2 A * +
+point,1716,A C * A B - C * +
+point,1408,A B * C - 30 -
+point,1552,A B * 7 * 2 /
+point,1809,A D * B D * + C D * +
+point,711,A D * B * C 8 * /
+point,2066,A B * C D * + E -
+point,1745,A B * C / 2 *
+point,1446,A B * C +
+point,297,D A B * C * - B /
+point,271,A B * C +
+point,1658,C B / 13 *
+point,2122,A 2 B * - 2 C * -
+point,1437,A C B / *
+point,1473,A C * 2 * B / 2 /
+point,522,A B - 2 A B - 2 / 2 / * -
+point,399,A A B + / 100 *
+point,1632,A B / C D / +
+point,1726,A B - C /
+point,1102,A B + 2 * 2 +
+point,1405,A B 100 * C / -
+point,887,A C * B C * +
+point,68,A C * B -
+point,1984,A B * C 2 * +
+point,72,A B + C + D + E / F * 60 /
+point,98,A B * 2 * C *
+point,1296,A B C * + D +
+point,1723,A B *
+point,278,A B + C /
+point,1651,A B C * -
+point,1639,A C * A B - /
+point,984,D E * F * 60 /
+point,2013,A A 7 / A A 7 / - 2 / + - B -
+point,1096,C A 100 / B * /
+point,1991,A B * C *
+point,2071,A C * B D * +
+point,945,A B 2 / +
+point,717,A B - C -
+point,792,A B - 2 /
+point,836,A B * C -
+point,1365,A C * B * 100 /
+point,1930,A A 4 / - A A 4 / - 2 / -
+point,1937,D E * A B + C + -
+point,658,A B - C - D /
+point,309,A B * C D * +
+point,1364,A 2 * 2 * A 2 * + A +
+point,1386,A B * 365 B - C * +
+point,194,A 2 * A +
+point,1128,A B * C * D *
+point,674,A B / A C / -
+point,210,C A B * /
+point,483,A 7 * B *
+point,392,A B - C - A / 100 *
+point,1923,A B - C -
+point,421,A 3 /
+point,1275,A C * B /
+point,1770,A B / A C / +
+point,1739,A 12 * B -
+point,1471,A 1 3 / * 1 2 / *
+point,725,A A B - +
+point,1273,A B * 100 / 1 C 100 / - *
+point,475,C B A / *
+point,1497,A B * C * 60 *
+point,196,A 2 * 5 A * +
+point,827,C D * A B * -
+point,672,A B + A +
+point,1650,A B 60 / *
+point,275,A B + C + D -
+point,1341,B A 60 * /
+point,436,A B * C * 10 / A /
+point,587,A B - C +
+point,2084,A A 4 / -
+point,1404,A B * C D * +
+point,1332,A A 1 B 100 / + * +
+point,1438,A 12 * B 12 * - C - 2 C * -
+point,115,A B + 7 /
+point,1606,A B - C /
+point,1112,A B * 7 /
+point,1130,A 2 / B -
+point,1690,A B + B 2 / + C -
+point,463,A A 4 / - A 2 / - B -
+point,570,A B / C *
+point,1181,A B - C - D - E - F -
+point,1448,A B * A C / B * -
+point,2007,A 2 * B 2 / +
+point,2037,C A B - C - D / -
+point,455,A B - C - D / 2 +
+point,1110,A B + C -
+point,435,A B * 2 *
+point,560,A B * C *
+point,1345,A B + C +
+point,720,A B + B C + +
+point,1362,A 1 1 7 / - * 1 1 3 / - *
+point,361,A B A * +
+point,642,B A C * /
+point,1884,A B + 5 /
+point,1792,C A - B -
+point,845,A B * A B * 3 * + A C * +
+point,1159,A B * A *
+point,23,A 3 * A 2 * +
+point,1882,A 2 * A +
+point,520,B A C * /
+point,1106,A 3 * B 4 * + C 5 * +
+point,1890,B 2 / C *
+point,1157,A B - C - A B - C - 2 / -
+point,314,A B * C -
+point,1137,A 1 2 + / 2 *
+point,405,A D * B E * + C F * +
+point,1878,A C * B *
+point,517,A A B - +
+point,608,A 2 A * +
+point,1604,A B * E * C - D -
+point,222,B A + C +
+point,742,A B * C - D - E B * -
+point,162,A B * 2 C * 10 * + 60 /
+point,46,A B * 144 * C /
+point,1270,A B C * -
+point,1607,A 4 3 / A * +
+point,1363,A B + A 2 / + B + C -
+point,1403,A B * C *
+point,1832,A B 100 / * 1 C 100 / - *
+point,1904,A 1 B 100 / - * C - A / 100 *
+point,2117,A B - A B - 5 / - A B - A B - 5 / - 3 / -
+point,1581,A A 2 / A 3 / + -
+point,286,A B C * -
+point,1469,A B - A 2 / -
+point,807,A B * C D * + E F * +
+point,2020,A B + C + 3 /
+point,1730,A B * C D * +
+point,1031,B B A * +
+point,1116,A B + C + C + D + 5 /
+point,892,A C * B -
+point,466,A 60 * B /
+point,1113,A B + C + E / D *
+point,1931,A C * B D * +
+point,151,A A B + + A B + C - + A B + C - D + +
+point,1225,A A 3 / - B +
+point,1378,A C * B D * +
+point,288,A B * B +
+point,328,A A 4 / - A A 4 / - 5 / -
+point,1282,A B 1 * * 2 /
+point,833,B A - B 3 / -
+point,1456,A B * A C * +
+point,1856,A B - A B - 2 / -
+point,2059,A B - A B - 2 / - C +
+point,1549,A B - C -
+point,17,A 2 B * +
+point,423,A B A * +
+point,647,C A / C B / -
+point,1009,A B - C + D - E + F +
+point,1772,A B 2 * +
+point,1751,A B * C * D *
+point,1292,A 60 * B - C -
+point,1139,A B 7 * -
+point,70,A B + C + 2 /
+point,397,A B * 2 * E C D * * +
+point,1986,A B * C -
+point,1052,A C * B -
+point,951,A 1 1 3 / - 1 4 / - *
+point,537,A B * C *
+point,92,A B + 7 + C -
+point,1085,A B - 2 B * -
+point,150,A B * C -
+point,9,C D B * A / -
+point,641,A B - C -
+point,1614,A C * B C * +
+point,810,A B * 2 *
+point,1572,C A - B -
+point,13,A B + C /
+point,1920,A B / C -
+point,1488,A B - C + D *
+point,80,A 2 * 3 /
+point,477,B 12 * A -
+point,1732,A B - C /
+point,772,A C * B -
+point,1310,A B C * + D -
+point,1942,A 3 / B *
+point,1662,A D 60 * C / B * -
+point,950,A B C + /
+point,66,A 1 B 100 / + *
+point,156,A B 60 / *
+point,2041,D A - B - C -
+point,1057,A B * C /
+point,1261,A B * C B * +
+point,1705,A C / A B / -
+point,875,A B A * +
+point,2063,2 A * B * C A * +
+point,1017,A 12 * B + C -
+point,1675,B A + C +
+point,256,4 2 B * B C - 2 * + *
+point,1418,A C - A C - B * 100 / +
+point,262,A B C + *
+point,2081,B 3 + C 2 / +
+point,623,A B C * - D - E - F - G +
+point,1135,A B - B 2 * - B 4 * - B 8 * -
+point,689,A B + C +
+point,391,A A B - + A B - C + + A A B - + + D -
+point,1664,A B / C *
+point,1952,A B * C D / /
+point,1679,A B + 2 B * + A B + 2 B * + 2 / +
+point,1653,A 12 * B /
+point,1973,A B A * +
+point,2025,A A B + + A B + C - +
+point,1616,A B - C - D - E -
+point,1511,A 2 A * +
+point,1999,A B * 100 / 1 C 100 / - *
+point,957,A B - C +
+point,540,A B * A C * + A D * +
+point,1123,B A 1 + /
+point,236,A B - C - 2 A * +
+point,226,A B * C * D *
+point,1409,A B 2 / *
+point,971,A A 2 / + B +
+point,1220,B A 1 + /
+point,578,A 2 * B 3 * +
+point,331,A B C + / B * A B C + / C * -
+point,494,A A 2 / - A 2 / 2 / -
+point,1702,B A - 2 /
+point,1153,A 2 / B - 2 B * -
+point,495,A E * C D * B * -
+point,1621,A 3 /
+point,1267,A 3 / B 3 / + C 3 / +
+point,329,B 1 A 100 / - *
+point,536,A B 1000 / + C 1000 / +
+point,1868,A B * C * D +
+point,691,B C + A -
+point,1314,A C * B /
+point,730,A B C * +
+point,765,A 2 * A +
+point,220,D A + B + C -
+point,564,A B * C C D + + C D + E + + F + -
+point,693,A B C * -
+point,634,C A B + -
+point,279,A B - C D * -
+point,1698,A 1 B 100 / - * C *
+point,1186,A 12 * 7 *
+point,447,A B * C D * + E A C + * +
+point,1111,A B * C -
+point,669,A B - A B - 2 / -
+point,1162,A B * 2 * C *
+point,2143,A A 2 * + B 5 * +
+point,339,C D B * - A /
+point,996,A B + 365 * 2 /
+point,1134,A B * C +
+point,852,A 1 B 100 / - /
+point,1121,A C * B D * +
+point,385,A 2 * 2 *
+point,470,A 3 * 2 *
+point,1075,A B C * - D E * -
+point,1895,A B C + *
+point,743,A B * C - A -
+point,1001,A B 60 / C + *
+point,1065,A B C * - D -
+point,1939,A B C * +
+point,506,A 60 * B - C - D -
+point,630,A B 12 * -
+point,1790,A B * C B * +
+point,916,A B + A /
+point,1953,A B * C D * -
+point,53,C A B / /
+point,1073,A B - C -
+point,1023,2 A B + *
+point,1848,C A - B * 7 *
+point,777,A C D * B * * E *
+point,1440,A A 2 / - A 2 / B - -
+point,129,A B C * -
+point,716,A B * B +
+point,379,A B C * /
+point,187,A B 100 / A * - 2 B * 100 / A * -
+point,296,A B + C -
+point,1578,A 2 * 12 *
+point,1424,A 20 / 1 -
+point,1600,C A B * -
+point,2083,A 2 * 3 / B /
+point,1899,A 7 * B 7 * +
+point,1376,A B C * - D - E -
+point,1697,A B * C * D /
+point,312,A 2 / B /
+point,1485,A B + C -
+point,796,A B C * -
+point,1142,D B 6 / C A / + /
+point,401,C A - B -
+point,26,A B * C A * +
+point,624,A B * A B * +
+point,857,A C * B 1 * +
+point,315,A 3 2 - *
+point,258,A B + C +
+point,1925,A B 2 / A - *
+point,1710,A 2 * B -
+point,1562,A B * 60 /
+point,450,A B - C -
+point,697,D A B + C + -
+point,2100,A 2 * B *
+point,304,C D * A B * C * -
+point,924,A 2 / B +
+point,205,A B + C - D - E F * - G -
+point,2033,C D 2001 - A * -
+point,1176,A 12 * C + 7 *
+point,923,C D 60 * * A B + /
+point,839,A 12 * B -
+point,579,A B - C -
+point,1631,A 1 B 100 / - *
+point,366,B A 100 / B * -
+point,2062,A 2 / B * A 2 / C * +
+point,167,A D /
+point,2043,A B 2 * -
+point,568,A D * C D B / * +
+point,1476,A B - 2 /
+point,2094,A B * C -
+point,559,A B + 2 C * - 2 /
+point,1915,B A 2 * /
+point,1719,A 1 1 2 / - * 1 1 4 / - *
+point,1750,A B + C 2 * +
+point,775,A B + C -
+point,1234,C A - B /
+point,1058,A 2 * B +
+point,1321,A B * C - B /
+point,1426,A B * 2 A * C * +
+point,1326,A 2 / A 2 / 2 / + 60 + 3 /
+point,677,A A B * 100 / +
+point,503,A A B + + 2 A B + * +
+point,1688,A B * C D * +
+point,1543,A B C + *
+point,51,A B + C -
+point,1619,A B 2 * +
+point,180,A A 2 / +
+point,2055,A B - C -
+point,694,A B - C - 2 B * -
+point,965,A B C * /
+point,1010,A B + A B + 2 / + 3 A B + * 2 / + 3 A B + * 2 / + 510 +
+point,1919,C A - B -
+point,228,A B - C -
+point,860,A B 2 / C 2 / + *
+point,785,A 2 * B C + -
+point,1218,A 1 B 100 / - * 1 C 100 / + *
+point,336,A B - C -
+point,1356,A B - C +
+point,847,A B * 60 * C *
+point,42,A B + C /
+point,24,C A B * /
+point,1472,A C * B D * +
+point,415,D 12 * B * C +
+point,377,A B - C - D -
+point,265,A 7 * B +
+point,1605,B C + D + A -
+point,1421,A B - C -
+point,1257,A 2 / B + A 2 / 3 / +
+point,1288,3 A * 1 1 2 / + 3 2 / + *
+point,1442,A 2 3 + /
+point,580,A B - C - D - 4 2 - /
+point,1713,A B + C + D *
+point,355,C A B + /
+point,1696,A 2 * 5 * B 2 * +
+point,1454,A 3 / 2 *
+point,449,A B + B C - +
+point,182,A 10 * B * 1 C 100 / - *
+point,274,A B - C -
+point,110,3 A 2 * B 2 * - *
+point,1666,2 B * A +
+point,299,C A 1 B 100 / - * /
+point,1843,A 2 A * + 4 A * + B -
+point,1079,A A B - +
+point,2089,A B / C *
+point,1104,A B - A B * 2 / + B -
+point,905,A B * C *
+point,1158,A 4 * C B * * 100 /
+point,111,A B + C +
+point,427,C A * A B + /
+point,1020,A 2 * 51 2 * +
+point,1823,A B * 2 *
+point,2075,A B * C D * + E /
+point,1308,A 3 / B +
+point,1902,C A B + B 2 / + /
+point,2027,A B C * + D E * -
+point,707,D A B + C + -
+point,203,A D B - C / +
+point,1223,A 2 A * +
+point,386,A B D C / * +
+point,1964,A B + 3 A * + B +
+point,1629,A 1 B 100 / + *
+point,77,A B - C -
+point,2022,A B + C + D + E + D E + +
+point,1625,A 2 A * B - +
+point,396,A B - 2 C D + * -
+point,913,B 7 * A -
+point,2082,A B * C D * + E +
+point,395,A B * C D * + A C + /
+point,941,A 2 * A 3 * + A 2 * -
+point,1436,A D * B E * + C F * +
+point,1224,A A B * +
+point,1652,A B * E * C D * F * +
+point,287,A B - C + A -
+point,1483,A 365 * 2 /
+point,2017,A B 3 * C / +
+point,790,D A - B - C -
+point,871,A 2 A * + 2 A * B - +
+point,1575,A B * C /
+point,1648,A B C * - D E * -
+point,714,A B + C +
+point,1945,A B * C *
+point,1645,A B + 2 *
+point,1285,A 2 * B + C +
+point,590,C A D * - B /
+point,547,A B - 12 /
+point,1669,C A B * / 100 *
+point,1399,A B * A -
+point,417,A C * D * B /
+point,16,A B C * +
+point,217,A 8 C * -
+point,403,A C * B D * +
+point,878,A B * C +
+point,1573,A 4 * B 4 * + C 4 * + D 4 * + E 4 * +
+point,1382,A C * B C * -
+point,1060,A B * 60 * 7 *
+point,713,C 60 * A B + /
+point,1372,A A A 100 - 2 / - 2 / -
+point,1026,A C * B * 100 /
+point,192,A B + C * 4 * 2 / 4 /
+point,343,A C - B /
+point,473,A 3 1 - *
+point,204,A C B * -
+point,1232,A 2 B * +
+point,1908,A B * C *
+point,20,A 2 / A 2 / 2 / -
+demonstration,1,A B * C -
+demonstration,2,A 1 B 100 / - *
+evaluation,447,A B C * D + *
+evaluation,450,A 2 B * +
+evaluation,454,3 A B + C + *
+evaluation,457,C D * A E * - B /
+evaluation,459,A B + C + A + D + B + 10 - 2 C * +
+evaluation,460,E 4 /
+evaluation,464,A C *
+evaluation,471,A B - C - 2 C * + D - E -
+evaluation,474,A B * 1 C 100 / + * 1 D 100 / - *
+evaluation,476,2 2 A * 3 / * 4 A 3 / * +
+evaluation,479,A B * C D * - E F * -
+evaluation,482,12 D A * B + C + *
+evaluation,486,A B C + 2 D * + / 1 -
+evaluation,487,D A B C * 100 / - *
+evaluation,489,F B C + B + C + D - E * /
+evaluation,490,B C * D A B + * 2 / +
+evaluation,491,A C + B / D E / +
+evaluation,493,A 2 A * + A + 6 -
+evaluation,494,3 A * B +
+evaluation,496,12 A - B *
+evaluation,497,A A 2 / - 3 * 4 /
+evaluation,499,B C * D * A - B C * E / /
+evaluation,503,F B * C * D -
+evaluation,504,D A - 2 B * 1 C 100 / - * -
+evaluation,508,4 A * C / 4 B * D / -
+evaluation,511,F B / A * D E + *
+evaluation,518,C A - A 2 / - 2 A * - B A * 2 / -
+evaluation,521,A B * C D * + E 12 F * A - D - * +
+evaluation,522,A C D + * B C * +
+evaluation,525,A A 2 / + B +
+evaluation,526,A B + C D * + 1 E 100 / - *
+evaluation,535,A B C * + D F / E * -
+evaluation,537,12 A * B + C D * /
+evaluation,539,D B A / C + *
+evaluation,542,A B * C * D * E / F *
+evaluation,548,D E * 100 / 1 F 100 / - * A B * 100 / C - -
+evaluation,556,B C - D /
+evaluation,558,3 C * E + 12 /
+evaluation,559,A B * C *
+evaluation,564,B C * D E * + F +
+evaluation,565,2 C A + * B +
+evaluation,568,B C + A /
+evaluation,573,A B * D C - *
+evaluation,576,A B C + D + E + F + *
+evaluation,578,C A / D B / +
+evaluation,579,2 A * 24 * B /
+evaluation,582,E B - C - D -
+evaluation,586,A B * B * B *
+evaluation,589,C D * A B * -
+evaluation,593,B C * D E * +
+evaluation,595,E F A B / - C D / - *
+evaluation,597,A B + C + D + 7 /
+evaluation,609,4 A B + * 2 C * +
+evaluation,611,A 12 B C + D + * + E F * +
+evaluation,613,A B C * D - A * B / 1 E 100 / + * +
+evaluation,616,2 A * B +
+evaluation,618,A B * C * D -
+evaluation,622,A B * 1 C 100 / - * D * 100 /
+evaluation,626,A B * C -
+evaluation,627,A B * C * D *
+evaluation,633,D F * 1 E 100 / - * A B * C - -
+evaluation,635,A B C * - D - E -
+evaluation,636,A 1 B 100 / - * C *
+evaluation,641,B C * A /
+evaluation,644,A B * C D * + E F * +
+evaluation,645,B 3 A * + 5 /
+evaluation,646,60 D * A - B - C -
+evaluation,647,D A B * 1 C 100 / - / -
+evaluation,649,F B - B 1 C 100 / + * - 1 D + B 1 C 100 / + * E - * -
+evaluation,654,A B * B C + / D -
+evaluation,656,E A B / C D / + *
+evaluation,660,D E - A B + * E 2 * C * +
+evaluation,663,C D * E F * + A B * /
+evaluation,665,2 A * B + 3 C * +
+evaluation,666,C C A * 100 / - C A * 100 / 1 B 100 / + * -
+evaluation,668,A B - C - 2 C * -
+evaluation,670,3 A B + * C - D -
+evaluation,671,E A C - * F B D - * +
+evaluation,679,A C * D *
+evaluation,683,A B * C D * + E F * +
+evaluation,687,A D * B E * + C F * +
+evaluation,695,A C * B D * -
+evaluation,697,B C A D * + *
+evaluation,699,A 7 B * 2 / - 7 C * -
+evaluation,703,A C + B -
+evaluation,704,A I - B * C I - D * + E I - F * + G I - H * +
+evaluation,705,A B - C - D - 2 /
+evaluation,706,4 A * 10 /
+evaluation,707,A B * C D * +
+evaluation,708,2 B * 1 3 A * 100 / - *
+evaluation,712,A C * B D * -
+evaluation,718,A F G B - H + D - I + E - * +
+evaluation,720,B 3 B A + * +
+evaluation,721,A C * B D * + E -
+evaluation,724,60 A * E - B C + D + /
+evaluation,725,B C - A 2 / -
+evaluation,739,A B + 2 B * +
+evaluation,754,A B * C + D / E -
+evaluation,756,A B * C - D - F G * - E /
+evaluation,761,A C * E * B D * F * + 100 /
+evaluation,776,B B 1 A 100 / - * +
+evaluation,778,A A B * + A B * 2 / + C * D /
+evaluation,780,D A / D C * B / +
+evaluation,781,A D * B E * + C F * -
+evaluation,791,A B * C * 10000 / A A B * 100 / - 2 / +
+evaluation,796,G C * B /
+evaluation,801,B C * D E * +
+evaluation,804,2 C A + * D B + *
+evaluation,811,A C C * / B *
+evaluation,813,52 A C / B D / + *
+evaluation,814,A A 2 / + B *
+evaluation,824,A A 4 / - B *
+evaluation,827,A 2 / B +
+evaluation,829,A B + 30 + B 4 / + 60 + C +
+evaluation,831,2 A * B /
+evaluation,834,2 A * B * 2 C * D * + E / F *
+evaluation,835,100 B D - * A C - D - E - /
+evaluation,839,A B - D 1 C 100 / - * + F 1 E 100 / - * +
+evaluation,844,A D * B E * + C F * +
+evaluation,846,A B - D - C /
+evaluation,847,B D + F + H + A - C - E - G -
+evaluation,848,3 A * B + C +
+evaluation,850,A B * C * D /
+evaluation,853,A B / C * A D * + E /
+evaluation,859,D A / E B / + F C / +
+evaluation,860,A B * 31 *
+evaluation,862,A B C + *
+evaluation,868,A B + B 3 / - A 4 / -
+evaluation,872,C D * A / C E * B / +
+evaluation,873,B B C + + B C + D + +
+evaluation,876,3 A * B *
+evaluation,878,A B - C - D - E 1 + /
+evaluation,881,A E * B - C - D -
+evaluation,883,A B * 2 A * C * + 4 A * D * +
+evaluation,884,A A B * + C *
+evaluation,885,3 A * B * 3 A * 1 C 100 / + * D * +
+evaluation,886,B A - 1 + C * D / F *
+evaluation,887,A B * C D * +
+evaluation,893,A B * C D * + E F * +
+evaluation,894,A 1 B 100 / + * 1 C 100 / - *
+evaluation,895,A B + C + D + E + F + G + H + I + 9 /
+evaluation,898,D A B * 2 B * + 2 B * C - + /
+evaluation,900,D F + B * 100 / D E * 100 / -
+evaluation,907,B 2 / C D * + A B - C - 4 / +
+evaluation,908,A 2 / B / A 2 / C / +
+evaluation,911,A D * B F * + C E * + G *
+evaluation,913,D 2 + A * B * C /
+evaluation,914,7 A C * B D * + *
+evaluation,919,A B * C - D / E *
+evaluation,921,2 A * 1 B + * C -
+evaluation,922,D 14 A * 60 / B C * + *
+evaluation,923,A D * B E * + C F * +
+evaluation,929,A B + C + 2 D * +
+evaluation,931,A B + C + D - E - F - 3 G * +
+evaluation,934,D A B * C * -
+evaluation,935,4 B *
+evaluation,936,A B C * D + * E *
