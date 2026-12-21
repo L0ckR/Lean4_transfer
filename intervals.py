@@ -22,7 +22,7 @@ def infer(family, value, ordered):
         metric = "proof" if j == 7 else "point"
         ix = included if j == 7 else sorted(family)
 
-        def matrix(m):
+        def matrix(m, view=view, metric=metric, ix=ix):
             return np.array(
                 [
                     [
@@ -62,21 +62,21 @@ def infer(family, value, ordered):
         lo, hi = np.percentile(values, [2.5, 97.5])
         diff = 100 * pair.mean()
         out.append(
-            dict(
-                first=a,
-                second=b,
-                view=view,
-                n=len(ix),
-                families=len(sizes),
-                positive=sum(t > 0 for t in family_effects),
-                negative=sum(t < 0 for t in family_effects),
-                endpoint=metric,
-                delta_pp=float(diff),
-                ci=[float(lo), float(hi)],
-                tails=tails,
-                signs=signs,
-                p=tails / signs,
-            )
+            {
+                "first": a,
+                "second": b,
+                "view": view,
+                "n": len(ix),
+                "families": len(sizes),
+                "positive": sum(t > 0 for t in family_effects),
+                "negative": sum(t < 0 for t in family_effects),
+                "endpoint": metric,
+                "delta_pp": float(diff),
+                "ci": [float(lo), float(hi)],
+                "tails": tails,
+                "signs": signs,
+                "p": tails / signs,
+            }
         )
     current = 0
     for pos, index in enumerate(sorted(range(8), key=lambda j: out[j]["p"])):

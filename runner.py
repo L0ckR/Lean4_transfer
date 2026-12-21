@@ -32,6 +32,7 @@ def check_lean(files, binary="lean"):
             res = subprocess.run(
                 [executable, *cmd],
                 text=True,
+                check=False,
                 encoding="utf-8",
                 stdout=subprocess.PIPE,
                 stderr=subprocess.STDOUT,
@@ -50,11 +51,13 @@ def check_lean(files, binary="lean"):
             path = name + ".lean"
             shutil.copyfile(HERE / "lean" / path, d / path)
             run("-o", name + ".olean", path)
+        reports = {}
         for name, content in sorted(files.items()):
             if not name.endswith(".lean"):
                 continue
             if Path(name).name != name:
                 raise ValueError(name)
             (d / name).write_bytes(content)
-            run(name)
+            reports[name] = run(name)
             print("Lean OK:", name, flush=True)
+        return reports

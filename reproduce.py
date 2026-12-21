@@ -11,6 +11,7 @@ from statistics import mean
 from predictions import certificates
 from runner import check_lean
 from separation import analyze, classify
+from teachers import check_teachers
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
@@ -188,6 +189,7 @@ def main():
     )
     witnesses(files, ordered, diagonal, args.pairs)
     family, scores = load_scores()
+    check_teachers(rows)
     numeric(scores)
     files.update(certificates(DATA, analyze))
     files["Examples.lean"] = (HERE / "lean/Examples.lean").read_bytes()

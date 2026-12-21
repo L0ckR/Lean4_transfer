@@ -1,0 +1,8 @@
+# Original library versions on T4. Install torch from the appropriate CUDA wheel index.
+torch==2.11.0
+transformers==4.57.3
+peft==0.18.0
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface_hub==0.36.2
+pyarrow==27.0.0

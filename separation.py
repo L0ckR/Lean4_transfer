@@ -62,7 +62,7 @@ def analyze(program, points=POINTS):
             f, x = stack.pop()
             op = {"+": "a", "-": "s", "*": "m", "/": "q"}[token]
 
-            def step(a, b):
+            def step(a, b, op=op):
                 if a is None or b is None:
                     return None
                 if op == "a":
@@ -187,14 +187,14 @@ def classify(buf):
                 files[key] = transfer_batch(
                     diagnostic == 0, t[j : j + 24], trained[i : i + 400]
                 )
-    summary = dict(
-        shape=SHAPE,
-        unique=len(expressions),
-        training_signatures=len(trained),
-        teaching_expressions=len(
+    summary = {
+        "shape": SHAPE,
+        "unique": len(expressions),
+        "training_signatures": len(trained),
+        "teaching_expressions": len(
             {x["rpn"] for x in rows if x["source"] != "evaluation"}
         ),
-        counts=[sum(r[k] for r in maps[1:]) for k in (1, 2)],
-        separation_keys=list(map(len, pos)),
-    )
+        "counts": [sum(r[k] for r in maps[1:]) for k in (1, 2)],
+        "separation_keys": list(map(len, pos)),
+    }
     return summary, files
